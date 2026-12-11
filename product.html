@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- الوضع الليلي: تفعيل قبل الرسم لمنع الوميض -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('aly_theme');
+                if (t !== 'dark' && t !== 'light') {
+                    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- ==================== SEO ==================== -->
+    <title>تفاصيل الطبق: مندي لحم | مطعم اليمن الأصيل</title>
+    <meta name="description" content="تفاصيل طبق مندي لحم في مطعم اليمن الأصيل: السعر، المكونات، الحجم، الإضافات المتاحة والكمية. اطلبه الآن عبر الموقع أو واتساب.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="product">
+    <meta property="og:locale" content="ar_YE">
+    <meta property="og:site_name" content="مطعم اليمن الأصيل">
+    <meta property="og:title" content="مندي لحم | مطعم اليمن الأصيل">
+    <meta property="og:description" content="لحم بقري طازج يُشوى على الفحم مع أرز بسمتي وبخار الفلفل اليماني.">
+    <meta property="og:image" content="assets/images/dish-mandi-meat.webp">
+    <meta property="og:image:width" content="480">
+    <meta property="og:image:height" content="360">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مندي لحم | مطعم اليمن الأصيل">
+    <meta name="twitter:description" content="لحم بقري طازج يُشوى على الفحم مع أرز بسمتي وبخار الفلفل اليماني.">
+    <meta name="twitter:image" content="assets/images/dish-mandi-meat.webp">
+    <meta name="theme-color" content="#A5642D">
+    <link rel="canonical" href="product.html">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "index.html" },
+            { "@type": "ListItem", "position": 2, "name": "قائمة الطعام", "item": "menu.html" },
+            { "@type": "ListItem", "position": 3, "name": "الطبق", "item": "product.html" }
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "مندي لحم",
+        "category": "أطباق يمنية",
+        "image": "assets/images/dish-mandi-meat.webp",
+        "description": "لحم بقري طازج يُشوى على الفحم مع أرز بسمتي وبخار الفلفل اليماني.",
+        "brand": { "@type": "Brand", "name": "مطعم اليمن الأصيل" }
+    }
+    </script>
+
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+
+    <!-- المرحلة الثانية: CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--
+        ============================================================
+        ملاحظة للمطور (المرحلة الخامسة - PHP + MySQL):
+        الصفحة الحالية تعرض بيانات تجريبية لطبق واحد (مندي لحم).
+        لاحقاً سيتم استبدال المحتوى الثابت هنا بمتغيرات PHP، مثل:
+          $dish['name'] ، $dish['price'] ، $dish['ingredients'] ...
+        وجلب صف الطبق من قاعدة البيانات عبر المعرّف id في الرابط:
+          product.html?id=madi-meat
+        ============================================================
+    -->
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- ============================================================
+         الترويسة الرئيسية - Header
+         ============================================================ -->
+    <header class="site-header" id="top">
+        <div class="container site-header__inner">
+
+            <div class="site-brand">
+                <a class="site-brand__link" href="index.html" aria-label="مطعم اليمن الأصيل - الصفحة الرئيسية">
+                    <img class="site-brand__logo" src="assets/images/logo.svg" width="72" height="72"
+                         alt="شعار مطعم اليمن الأصيل">
+                    <span class="site-brand__name">
+                        <strong>مطعم اليمن الأصيل</strong>
+                        <small>مطبخ يمني أصيل</small>
+                    </span>
+                </a>
+            </div>
+
+            <!-- قائمة الهاتف: تعمل بالكامل عبر CSS دون JavaScript -->
+            <input class="mobile-menu-checkbox" type="checkbox" id="mobile-menu-toggle"
+                   aria-controls="primary-navigation">
+            <label class="mobile-menu-toggle" for="mobile-menu-toggle">
+                <span>القائمة</span>
+            </label>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="التنقل الرئيسي">
+                <ul class="primary-nav__list">
+                    <li><a class="primary-nav__link" href="index.html">الرئيسية</a></li>
+                    <li><a class="primary-nav__link is-active" href="menu.html">قائمة الطعام</a></li>
+                    <li><a class="primary-nav__link" href="about.html">عن المطعم</a></li>
+                    <li><a class="primary-nav__link" href="index.html#offers">العروض</a></li>
+                    <li><a class="primary-nav__link" href="reservation.html">الحجوزات</a></li>
+                    <li><a class="primary-nav__link" href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-header__actions">
+                <button class="cart-link" type="button" data-cart-toggle aria-expanded="false" aria-controls="cart-drawer" aria-label="سلة الطلبات">
+                    <svg class="cart-link__icon" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <path d="M2.5 3h2.2l2.5 11.4a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.25L21 7.2H6.1"/>
+                        <circle cx="9.5" cy="20" r="1.5"/>
+                        <circle cx="17.5" cy="20" r="1.5"/>
+                    </svg>
+                    <span class="cart-link__count" data-cart-count aria-live="polite">0</span>
+                </button>
+                <a class="btn btn--ghost" href="contact.html">اتصل بنا</a>
+                <a class="btn btn--primary" href="menu.html">اطلب الآن</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ==================== ترويسة الصفحة ==================== -->
+        <div class="container">
+            <nav class="breadcrumb" aria-label="مسار التنقل">
+                <ol>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">قائمة الطعام</a></li>
+                    <li><a href="menu.html#mandi">المندي</a></li>
+                    <li aria-current="page">مندي لحم</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- فاصل قمري زخرفي -->
+        <div class="qamariya-divider" aria-hidden="true">
+            <span class="qamariya-divider__line"></span>
+            <img class="qamariya-divider__img" src="assets/images/qamariya.svg"
+                 alt="" width="220" height="120" loading="lazy" decoding="async">
+            <span class="qamariya-divider__line"></span>
+        </div>
+
+        <!--
+            ============================================================
+            تفاصيل الطبق - Product
+            ============================================================
+        -->
+        <section class="product" id="product" aria-labelledby="product-title">
+            <div class="container product__inner">
+
+                <!-- الصورة الرئيسية -->
+                <div class="product__media">
+                    <img class="product__image" src="assets/images/dish-mandi-meat.webp" width="800" height="600"
+                         alt="مندي لحم يمني محمر يُقدَّم مع أرز بسمتي"
+                         fetchpriority="high" decoding="async">
+
+                    <ul class="product__thumbs" aria-label="صور إضافية للطبق">
+                        <li>
+                            <img src="assets/images/gallery-dishes.webp" width="160" height="120"
+                                 alt="مندي لحم من زاوية أخرى" loading="lazy" decoding="async">
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- تفاصيل وخيارات الطلب -->
+                <div class="product__details">
+
+                    <h1 class="product__title" id="product-title">مندي لحم</h1>
+
+                    <p class="product__category">التصنيف: <a href="menu.html#mandi">المندي</a></p>
+
+                    <p class="product__rating">
+                        <span aria-hidden="true">★★★★★</span>
+                        <span>4.9 من 5 (320 تقييم)</span>
+                    </p>
+
+                    <p class="product__status product__status--available">متوفر حالياً</p>
+
+                    <p class="product__price">
+                        <span class="product__price-value">85</span>
+                        <span class="product__price-currency">ر.س</span>
+                    </p>
+
+                    <p class="product__short-description">
+                        مندي لحم يمني أصيل: لحم بقري طازج يُشوى على الفحم ببطء حتى ينضج تماماً،
+                        ويُقدَّم مع أرز بسمتي مطبوخ بالخشب وبخار الفلفل اليماني.
+                    </p>
+
+                    <!-- يمكن ربطه لاحقاً بـ PHP: استبدال الوصف بمحتوى قاعدة البيانات -->
+                    <div class="product__description">
+                        <h2>وصف الطبق</h2>
+                        <p>
+                            يبدأ تجهيز المندي من الساعات الأولى من الصباح.
+                            يُتبَّل اللحم بالثوم والزعتر والهيل، ثم يُشوى على الفحم في فرن أرضي
+                            حتى ينضج ببطء ويحتفظ بعصير اللحم، بينما يُطهى الأرز بالبخار
+                            في قدر منفصل. يُقدَّم الطبق ساخناً مع صلصة الطحينة والليمون.
+                        </p>
+                    </div>
+
+                    <!-- المكونات -->
+                    <section class="product__ingredients" aria-labelledby="ingredients-title">
+                        <h2 id="ingredients-title">المكونات</h2>
+                        <ul>
+                            <li>لحم بقري طازج</li>
+                            <li>أرز بسمتي</li>
+                            <li>ثوم مجفف وزعتر بري</li>
+                            <li>هيل أسود وفلفل يماني</li>
+                            <li>زيت زيتون</li>
+                            <li>ملح وليمون طازج</li>
+                        </ul>
+                    
+                    <!-- ============ تقييم تجريبي (Frontend فقط) ============ -->
+                    <form class="review-form" data-review-form novalidate>
+                        <h2 class="review-form__title">قيّم هذا الطبق</h2>
+
+                        <div class="form-field">
+                            <span class="review-form__label" id="review-rating-label">تقييمك</span>
+                            <div class="star-rating" data-star-rating role="radiogroup"
+                                 aria-labelledby="review-rating-label">
+                                <input type="radio" id="rating-5" name="rating" value="5">
+                                <label for="rating-5">&#9733;</label>
+                                <input type="radio" id="rating-4" name="rating" value="4">
+                                <label for="rating-4">&#9733;</label>
+                                <input type="radio" id="rating-3" name="rating" value="3">
+                                <label for="rating-3">&#9733;</label>
+                                <input type="radio" id="rating-2" name="rating" value="2">
+                                <label for="rating-2">&#9733;</label>
+                                <input type="radio" id="rating-1" name="rating" value="1">
+                                <label for="rating-1">&#9733;</label>
+                            </div>
+                            <p class="review-form__output" data-review-output
+                               aria-live="polite">لم تختر تقييماً بعد.</p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="review-text">رأيك (اختياري)</label>
+                            <textarea id="review-text" name="review_text" rows="3"
+                                      maxlength="500"
+                                      placeholder="مثال: الطعم أصيل وكمية مناسبة."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button class="btn btn--primary" type="submit">إرسال التقييم</button>
+                        </div>
+
+                        <p class="form-hint">
+                            نسخة تجريبية للواجهة فقط: التقييم يُعرض على الشاشة ولا يُحفظ
+                            في قاعدة البيانات.
+                        </p>
+                    </form>
+</section>
+
+                    <!-- ============ نموذج الإضافة إلى السلة ============ -->
+                    <!--
+                        النموذج جاهز للإرسال إلى PHP لاحقاً عبر action="add-to-cart.php".
+                        الحقول المنسقة مسبقاً تسهّل استقبالها في الخادم.
+                    -->
+                    <form class="product-form order-form" method="post" action="#">
+
+                        <!-- معرّف الطبق: حقل مخفي يُستخدم في قاعدة البيانات -->
+                        <input type="hidden" name="dish_id" value="madi-meat">
+                        <input type="hidden" name="dish_name" value="مندي لحم">
+
+                        <!-- الحجم -->
+                        <fieldset class="form-fieldset">
+                            <legend>الحجم</legend>
+
+                            <div class="radio">
+                                <input type="radio" id="size-regular" name="size" value="regular" checked>
+                                <label for="size-regular">حجم عادي (يكفي شخصين)</label>
+                            </div>
+
+                            <div class="radio">
+                                <input type="radio" id="size-large" name="size" value="large">
+                                <label for="size-large">حجم كبير (يكفي أربعة أشخاص)</label>
+                            </div>
+
+                            <div class="radio">
+                                <input type="radio" id="size-family" name="size" value="family">
+                                <label for="size-family">حجم عائلي (يكفي ستة أشخاص)</label>
+                            </div>
+                        </fieldset>
+
+                        <!-- الإضافات -->
+                        <fieldset class="form-fieldset">
+                            <legend>الإضافات (اختياري)</legend>
+
+                            <div class="checkbox">
+                                <input type="checkbox" id="extra-rice" name="extras[]" value="extra-rice">
+                                <label for="extra-rice">أرز إضافي</label>
+                            </div>
+
+                            <div class="checkbox">
+                                <input type="checkbox" id="extra-salad" name="extras[]" value="extra-salad">
+                                <label for="extra-salad">سلطة عربية</label>
+                            </div>
+
+                            <div class="checkbox">
+                                <input type="checkbox" id="extra-sauce" name="extras[]" value="extra-sauce">
+                                <label for="extra-sauce">صلصة طحينة إضافية</label>
+                            </div>
+
+                            <div class="checkbox">
+                                <input type="checkbox" id="extra-coffee" name="extras[]" value="extra-coffee">
+                                <label for="extra-coffee">قهوة يمنية</label>
+                            </div>
+                        </fieldset>
+
+                        <!-- الكمية -->
+                        <div class="form-field">
+                            <label for="quantity">الكمية</label>
+                            <input type="number" id="quantity" name="quantity" value="1"
+                                   min="1" max="20" step="1" required>
+                        </div>
+
+                        <!-- ملاحظات العميل -->
+                        <div class="form-field">
+                            <label for="customer-notes">ملاحظات للطلب</label>
+                            <textarea id="customer-notes" name="notes" rows="4"
+                                      placeholder="مثال: بصل معتدل، أرز إضافي، حار قليل" maxlength="500"></textarea>
+                        </div>
+
+                        <!-- الإجراء -->
+                        <div class="form-actions">
+                            <button class="btn btn--primary" type="submit">أضف إلى السلة</button>
+                            <a class="btn btn--outline" href="menu.html">العودة إلى القائمة</a>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== أطباق ذات صلة ==================== -->
+        <section class="section related-products" aria-labelledby="related-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 class="section__title" id="related-title">أطباق ذات صلة</h2>
+                    <p class="section__subtitle">قد يعجبك أيضاً.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="madi-chicken" data-category="mandi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madi-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-mandi-chicken.webp" width="480" height="360"
+                                     alt="مندي دجاج يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مندي دجاج</h3>
+                                <p class="card__price"><span>65</span> ر.س</p>
+                                <a class="btn btn--outline" href="product.html?id=madi-chicken">عرض التفاصيل</a>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="madi-lamb" data-category="mandi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madi-lamb" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-mandi-lamb.webp" width="480" height="360"
+                                     alt="مندي ضأن يمني فاخر" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مندي ضأن</h3>
+                                <p class="card__price"><span>120</span> ر.س</p>
+                                <a class="btn btn--outline" href="product.html?id=madi-lamb">عرض التفاصيل</a>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="madhbi-meat" data-category="madhbi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madhbi-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-madhbi-meat.webp" width="480" height="360"
+                                     alt="مظبي لحم يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مظبي لحم</h3>
+                                <p class="card__price"><span>75</span> ر.س</p>
+                                <a class="btn btn--outline" href="product.html?id=madhbi-meat">عرض التفاصيل</a>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== دعوة للحجز ==================== -->
+        <section class="section product-cta" aria-labelledby="product-cta-title">
+            <div class="container">
+                <h2 class="section__title" id="product-cta-title">تفضل العشاء في المطعم؟</h2>
+                <p class="section__subtitle">احجز طاولتك الآن واستمتع بالطبق ساخناً.</p>
+                <div class="reservation-cta__actions">
+                    <a class="btn btn--primary" href="reservation.html">احجز طاولة</a>
+                    <a class="btn btn--outline" href="contact.html">تواصل معنا</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         التذييل - Footer
+         ============================================================ -->
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+
+            <div class="site-footer__brand">
+                <img src="assets/images/logo.svg" width="64" height="64"
+                     alt="شعار مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                <p class="site-footer__tagline">
+                    مطبخ يمني أصيل يقدّم المندي والمظبي والفحسة والسلتة وأطباقاً شعبية بنكهة لا تُنسى.
+                </p>
+            </div>
+
+            <nav class="site-footer__nav" aria-label="روابط الموقع في التذييل">
+                <h2 class="site-footer__title">روابط الموقع</h2>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">قائمة الطعام</a></li>
+                    <li><a href="about.html">عن المطعم</a></li>
+                    <li><a href="index.html#offers">العروض</a></li>
+                    <li><a href="reservation.html">الحجوزات</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-footer__social">
+                <h2 class="site-footer__title">تابعنا</h2>
+<ul>
+                    <li><a href="#" rel="noopener" aria-label="صفحة المطعم على فيسبوك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إنستغرام">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إكس (تويتر)">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.53 3h3.04l-6.63 7.58L21.75 21h-6.1l-4.78-6.25L5.4 21H2.36l7.09-8.1L2.25 3h6.26l4.32 5.71L17.53 3Zm-1.07 16.15h1.69L7.62 4.76H5.81l10.65 14.39Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على تيك توك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.6 2h-2.9v13.2a2.5 2.5 0 1 1-2.5-2.5c.24 0 .47.04.7.11V9.7a5.6 5.6 0 1 0 4.6 5.5V8.9a6.4 6.4 0 0 0 3.8 1.24V7.2a3.6 3.6 0 0 1-3.7-3.6V2Z"/></svg>
+                    </a></li>
+                    <li><a href="https://wa.me/966501234567" rel="noopener" aria-label="تواصل عبر واتساب">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22.5l5.85-1.53a9.8 9.8 0 0 0 4.19.94h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.02-5.1-2.88-6.96A9.77 9.77 0 0 0 12.04 2Zm0 17.9h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.08.8.82-3-.19-.31a8.06 8.06 0 0 1-1.24-4.32c0-4.48 3.66-8.13 8.15-8.13a8.1 8.1 0 0 1 8.13 8.14c0 4.48-3.66 8.13-8.14 8.13Zm4.46-6.1c-.24-.13-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.77.97-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.7-.14-.24-.01-.37.11-.5.11-.11.25-.28.37-.42.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.75-1.82-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.31-.22.24-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.72 2.62 4.16 3.67.58.25 1.04.4 1.39.51.59.19 1.12.16 1.54.1.47-.07 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.46-.29Z"/></svg>
+                    </a></li>
+                </ul>
+            </div>
+
+            <div class="site-footer__contact">
+                <h2 class="site-footer__title">معلومات التواصل</h2>
+                <ul>
+                    <li><a href="tel:+966501234567" dir="ltr">+966 50 123 4567</a></li>
+                    <li><a href="mailto:info@almonyemen.com" dir="ltr">info@almonyemen.com</a></li>
+                    <li>
+                        <address>العلا، المملكة العربية السعودية</address>
+                    </li>
+                    <li>السبت - الخميس: <span dir="ltr">10:00 ص - 11:00 م</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="site-footer__bottom">
+            <p>© 2026 مطعم اليمن الأصيل. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript للواجهة فقط - المرحلة الثالثة -->
+    <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- الوضع الليلي: تفعيل قبل الرسم لمنع الوميض -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('aly_theme');
+                if (t !== 'dark' && t !== 'light') {
+                    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- ==================== SEO ==================== -->
+    <title>عن المطعم | قصة مطعم اليمن الأصيل ووصفاته الأصيلة</title>
+    <meta name="description" content="تعرف على قصة مطعم اليمن الأصيل منذ عام 2004: فلسفتنا في الطبخ اليمني، جودة المكونات، طريقة تحضير المندي، وقيم المطعم.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_YE">
+    <meta property="og:site_name" content="مطعم اليمن الأصيل">
+    <meta property="og:title" content="عن المطعم | مطعم اليمن الأصيل">
+    <meta property="og:description" content="مطبخ يمني أصيل يقدّم وصفات موروثة بمكونات طازجة، منذ أكثر من عشرين عاماً.">
+    <meta property="og:image" content="assets/images/quality-spices.webp">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="عن المطعم | مطعم اليمن الأصيل">
+    <meta name="twitter:description" content="مطبخ يمني أصيل يقدّم وصفات موروثة بمكونات طازجة، منذ أكثر من عشرين عاماً.">
+    <meta name="twitter:image" content="assets/images/quality-spices.webp">
+    <meta name="theme-color" content="#A5642D">
+    <link rel="canonical" href="about.html">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "index.html" },
+            { "@type": "ListItem", "position": 2, "name": "من نحن", "item": "about.html" }
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": "عن مطعم اليمن الأصيل",
+        "url": "about.html",
+        "inLanguage": "ar",
+        "about": {
+            "@type": "Restaurant",
+            "name": "مطعم اليمن الأصيل",
+            "servesCuisine": ["Yemeni", "Arabic", "Middle Eastern"]
+        }
+    }
+    </script>
+
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+
+    <!-- المرحلة الثانية: CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- ============================================================
+         الترويسة الرئيسية - Header
+         ============================================================ -->
+    <header class="site-header" id="top">
+        <div class="container site-header__inner">
+
+            <div class="site-brand">
+                <a class="site-brand__link" href="index.html" aria-label="مطعم اليمن الأصيل - الصفحة الرئيسية">
+                    <img class="site-brand__logo" src="assets/images/logo.svg" width="72" height="72"
+                         alt="شعار مطعم اليمن الأصيل">
+                    <span class="site-brand__name">
+                        <strong>مطعم اليمن الأصيل</strong>
+                        <small>مطبخ يمني أصيل</small>
+                    </span>
+                </a>
+            </div>
+
+            <!-- قائمة الهاتف: تعمل بالكامل عبر CSS دون JavaScript -->
+            <input class="mobile-menu-checkbox" type="checkbox" id="mobile-menu-toggle"
+                   aria-controls="primary-navigation">
+            <label class="mobile-menu-toggle" for="mobile-menu-toggle">
+                <span>القائمة</span>
+            </label>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="التنقل الرئيسي">
+                <ul class="primary-nav__list">
+                    <li><a class="primary-nav__link" href="index.html">الرئيسية</a></li>
+                    <li><a class="primary-nav__link" href="menu.html">قائمة الطعام</a></li>
+                    <li><a class="primary-nav__link is-active" href="about.html" aria-current="page">عن المطعم</a></li>
+                    <li><a class="primary-nav__link" href="index.html#offers">العروض</a></li>
+                    <li><a class="primary-nav__link" href="reservation.html">الحجوزات</a></li>
+                    <li><a class="primary-nav__link" href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-header__actions">
+                <button class="cart-link" type="button" data-cart-toggle aria-expanded="false" aria-controls="cart-drawer" aria-label="سلة الطلبات">
+                    <svg class="cart-link__icon" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <path d="M2.5 3h2.2l2.5 11.4a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.25L21 7.2H6.1"/>
+                        <circle cx="9.5" cy="20" r="1.5"/>
+                        <circle cx="17.5" cy="20" r="1.5"/>
+                    </svg>
+                    <span class="cart-link__count" data-cart-count aria-live="polite">0</span>
+                </button>
+                <a class="btn btn--ghost" href="contact.html">اتصل بنا</a>
+                <a class="btn btn--primary" href="menu.html">اطلب الآن</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ==================== ترويسة الصفحة ==================== -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="مسار التنقل">
+                    <ol>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li aria-current="page">عن المطعم</li>
+                    </ol>
+                </nav>
+
+                <h1 id="page-title">عن المطعم</h1>
+                <p class="page-header__description">
+                    قصة مطعم اليمن الأصيل، من مطبخ بيتي صغير إلى وجهة طعام يحبها ضيوفنا في كل زيارة.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== قصة المطعم ==================== -->
+        <section class="section about-story" id="story" aria-labelledby="story-title">
+            <div class="container about-story__inner">
+
+                <div class="about-story__content">
+                    <h2 class="section__title" id="story-title">قصة المطعم</h2>
+                    <p>
+                        بدأت حكايتنا في مطبخ بيتنا في العلا، حيث كان جدّنا يطبخ المندي أمام
+                        الجميع، ويجمع حوله العائلة والأصدقاء. كان يقول دائماً أن الطبق الناجح
+                        يحتاج إلى وقت وصبر ومكونات صادقة، وأن المذاق لا يمكن اختصاره بالبهارات.
+                    </p>
+                    <p>
+                        في عام 2004 قررنا فتح أبواب <strong>مطعم اليمن الأصيل</strong> بغلاف
+                        أصفر وخشب دافئ، وقلبت الوصفة إلى مهنة، لكن المبدأ بقي كما هو:
+                        مكونات طازجة، وتتبيل على الطريقة اليمنية، وطبخ ببطء دون اختصارات.
+                    </p>
+                    <p>
+                        اليوم وبعد أكثر من عشرين عاماً، ما زلنا نطبخ القدر الكبير
+                        نفسه، ونقدّم نفس الوصفة الأولى التي بدأنا بها، لأن الضيافة اليمنية
+                        لا تعرف الكسل.
+                    </p>
+                </div>
+
+                <div class="about-story__media">
+                    <img src="assets/images/story-restaurant.svg" width="800" height="600"
+                         alt="جانب من صالة مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== تاريخ التأسيس ==================== -->
+        <section class="section timeline" id="history" aria-labelledby="history-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="history-title">تاريخ التأسيس</h2>
+                    <p class="section__subtitle">محطات مهمة منذ البداية حتى اليوم.</p>
+                </header>
+
+                <!-- ملاحظة: يمكن لاحقاً تحويل هذه النقاط إلى جدول زمني من قاعدة البيانات -->
+                <ol class="timeline__list">
+                    <li class="timeline__item">
+                        <p class="timeline__year">2004</p>
+                        <h3 class="timeline__title">الافتتاح الأول</h3>
+                        <p class="timeline__text">
+                            افتتاح المطعم في شارع الزبيري بالعلا بثمانية طاولات وقائمة لا تتجاوز
+                            خمسة عشر طبقاً.
+                        </p>
+                    </li>
+                    <li class="timeline__item">
+                        <p class="timeline__year">2009</p>
+                        <h3 class="timeline__title">افتتاح الفرن الأرضي</h3>
+                        <p class="timeline__text">
+                            إدخال الفرن الأرضي التقليدي لطبخ المدفون والمندي بالطريقة
+                            الأصلية التي لا يعرفها إلا أهل اليمن.
+                        </p>
+                    </li>
+                    <li class="timeline__item">
+                        <p class="timeline__year">2015</p>
+                        <h3 class="timeline__title">توسيع الصالة</h3>
+                        <p class="timeline__text">
+                            توسعة المطعم ليكون مناسباً للعائلات والمجموعات، وإضافة قسم
+                            العائلات وصالة خاصة للمناسبات.
+                        </p>
+                    </li>
+                    <li class="timeline__item">
+                        <p class="timeline__year">2021</p>
+                        <h3 class="timeline__title">خدمة التوصيل</h3>
+                        <p class="timeline__text">
+                            إطلاق خدمة الطلب عبر الهاتف وواتساب وتوصيل الأطباق إلى باب
+                            المنزل في مدينة العلا.
+                        </p>
+                    </li>
+                    <li class="timeline__item">
+                        <p class="timeline__year">2026</p>
+                        <h3 class="timeline__title">الموقع الإلكتروني</h3>
+                        <p class="timeline__text">
+                            إطلاق الموقع الإلكتروني الجديد للحجز والطلب ومتابعة العروض
+                            الأسبوعية.
+                        </p>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+        <!-- ==================== فلسفة المطعم ==================== -->
+        <section class="section philosophy" id="philosophy" aria-labelledby="philosophy-title">
+            <div class="container philosophy__inner">
+
+                <div class="philosophy__content">
+                    <h2 class="section__title" id="philosophy-title">فلسفة المطعم</h2>
+                    <p>
+                        نؤمن أن الطعام ليس مجرد أكل، بل ذاكرة تُشارك بين الأجيال. لذلك نحافظ
+                        على الوصفات كما هي دون إضافة أو حذف، ونحترم اختلاف الفصول،
+                        فنأكل طبق الفحسة شتاءً كما كانت أمهاتنا يفعلن، وطبق الشفوت في المناسبات.
+                    </p>
+
+                    <ul class="philosophy__points">
+                        <li>
+                            <h3>الصدق قبل كل شيء</h3>
+                            <p>لا نستخدم اختصارات في التحضير، ولا نخفف من البهارات.</p>
+                        </li>
+                        <li>
+                            <h3>الوقت جزء من الوصفة</h3>
+                            <p>الطبخ البطيء على الفحم هو السر في نكهة المندي والمظبي.</p>
+                        </li>
+                        <li>
+                            <h3>الضيافة أولاً</h3>
+                            <p>كل زائر عندنا ضيف، ونتعامل معه كما نتعامل مع أهلنا.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="philosophy__media">
+                    <img src="assets/images/feature-recipes.webp" width="800" height="600"
+                         alt="دفتر الوصفات اليمنية القديمة في مطبخ المطعم" loading="lazy" decoding="async">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== جودة المكونات ==================== -->
+        <section class="section quality" id="quality" aria-labelledby="quality-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="quality-title">جودة المكونات</h2>
+                    <p class="section__subtitle">نبدأ من الاختيار، فالمذاق يُصنع قبل الطبق.</p>
+                </header>
+
+                <ul class="grid grid--features">
+                    <li class="feature">
+                        <img src="assets/images/feature-fresh.webp" width="320" height="240"
+                             alt="لحوم طازجة من السوق المحلي" loading="lazy" decoding="async">
+                        <h3 class="feature__title">لحوم طازجة يومياً</h3>
+                        <p class="feature__text">
+                            نشتري اللحوم من أسواق محلية موثوقة كل صباح، ولا نخزن أي لحم مبرّد.
+                        </p>
+                    </li>
+                    <li class="feature">
+                        <img src="assets/images/quality-spices.webp" width="320" height="240"
+                             alt="بهارات يمنية مطحونة طازجة" loading="lazy" decoding="async">
+                        <h3 class="feature__title">بهارات مطحونة طازجة</h3>
+                        <p class="feature__text">
+                            الهيل والفلفل اليماني والكزبرة تُطحن في مطبخنا أسبوعياً.
+                        </p>
+                    </li>
+                    <li class="feature">
+                        <img src="assets/images/quality-vegetables.webp" width="320" height="240"
+                             alt="خضار موسمية طازجة" loading="lazy" decoding="async">
+                        <h3 class="feature__title">خضار موسمية</h3>
+                        <p class="feature__text">
+                            نختار الخضار والفواكه حسب الموسم، لنضمن النكهة والطعم في كل طبق.
+                        </p>
+                    </li>
+                    <li class="feature">
+                        <img src="assets/images/quality-rice.webp" width="320" height="240"
+                             alt="أرز بسمتي فاخر" loading="lazy" decoding="async">
+                        <h3 class="feature__title">أرز بسمتي فاخر</h3>
+                        <p class="feature__text">
+                            نستخدم أرز بسمتي طويل الحبة يُطهى على الخشب كما تُطبخ الأرز
+                            في البيوت اليمنية.
+                        </p>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== طريقة إعداد الطعام ==================== -->
+        <section class="section preparation" id="preparation" aria-labelledby="preparation-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="preparation-title">طريقة إعداد الطعام</h2>
+                    <p class="section__subtitle">أربع خطوات تفصل بين المكونات والطبق النهائي.</p>
+                </header>
+
+                <ol class="steps">
+                    <li class="step">
+                        <h3 class="step__title">١. الاختيار والتقطيع</h3>
+                        <p class="step__text">
+                            نختار أفضل القطع ونقطّعها بأحجام مناسبة مع مراعاة وقت الطهي.
+                        </p>
+                    </li>
+                    <li class="step">
+                        <h3 class="step__title">٢. التتبيل</h3>
+                        <p class="step__text">
+                            تُتبَّل اللحوم بالثوم والزعبر والهيل والفلفل اليماني لساعات
+                            قبل الطهي لتتشرّب النكهة.
+                        </p>
+                    </li>
+                    <li class="step">
+                        <h3 class="step__title">٣. الطبخ البطيء</h3>
+                        <p class="step__text">
+                            يُشوى اللحم على الفحم أو في الفرن الأرضي حتى ينضج ببطء،
+                            ويُطهى الأرز بالبخار مع البهارات.
+                        </p>
+                    </li>
+                    <li class="step">
+                        <h3 class="step__title">٤. التقديم</h3>
+                        <p class="step__text">
+                            يُقدَّم الطبق ساخناً مع الأرز والصلصة والبقدونس،
+                           ويُزيَّن بمذاق يمني خالص.
+                        </p>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+        <!-- ==================== صور المطعم ==================== -->
+        <section class="section about-gallery" id="gallery" aria-labelledby="gallery-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="gallery-title">صور من داخل المطعم</h2>
+                    <p class="section__subtitle">مكان يجمع بين الأصالة والضيافة.</p>
+                </header>
+
+                <ul class="gallery__list">
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-seating.svg" width="600" height="450"
+                                 alt="الجلسات الداخلية المكيّفة" loading="lazy" decoding="async">
+                            <figcaption>جلسات مريحة لأفراد العائلة</figcaption>
+                        </figure>
+                    </li>
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-front.svg" width="600" height="450"
+                                 alt="واجهة المطعم من الخارج" loading="lazy" decoding="async">
+                            <figcaption>واجهة المطعم</figcaption>
+                        </figure>
+                    </li>
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-kitchen.svg" width="600" height="450"
+                                 alt="مطبخ المطعم أثناء تحضير الأطباق" loading="lazy" decoding="async">
+                            <figcaption>مطبخنا المفتوح</figcaption>
+                        </figure>
+                    </li>
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-dishes.webp" width="600" height="450"
+                                 alt="أطباقنا على الطاولة" loading="lazy" decoding="async">
+                            <figcaption>أطباقنا المقدَّمة على الطاولة</figcaption>
+                        </figure>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== قيم المطعم ==================== -->
+        <section class="section values" id="values" aria-labelledby="values-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="values-title">قيم المطعم</h2>
+                    <p class="section__subtitle">المبادئ التي نعمل بها كل يوم.</p>
+                </header>
+
+                <ul class="grid grid--values">
+                    <li class="value-card">
+                        <h3 class="value-card__title">الأصالة</h3>
+                        <p>نحافظ على الوصفة الأصلية كما توارثتها الأجيال.</p>
+                    </li>
+                    <li class="value-card">
+                        <h3 class="value-card__title">النظافة</h3>
+                        <p>مطبخ مفتوح أمام ضيوفنا ترى فيه كل شيء.</p>
+                    </li>
+                    <li class="value-card">
+                        <h3 class="value-card__title">الكرم</h3>
+                        <p>قيمة الطبق دائماً أكبر من حجمه، لأن الكرم شأن يمني.</p>
+                    </li>
+                    <li class="value-card">
+                        <h3 class="value-card__title">العناية</h3>
+                        <p>نعامل كل طلب وكأنه لأهلنا، من القلب إلى المائدة.</p>
+                    </li>
+                    <li class="value-card">
+                        <h3 class="value-card__title">الصدق</h3>
+                        <p>سعر واضح، ومكونات حقيقية، ووصف بلا مبالغة.</p>
+                    </li>
+                    <li class="value-card">
+                        <h3 class="value-card__title">المجتمع</h3>
+                        <p>نوظف من أهل المدينة وندعم المنتجات المحلية.</p>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== دعوة للزيارة ==================== -->
+        <section class="section about-cta" aria-labelledby="about-cta-title">
+            <div class="container">
+                <h2 class="section__title" id="about-cta-title">تفضل بزيارتنا</h2>
+                <p class="section__subtitle">بابنا مفتوح من السبت إلى الخميس.</p>
+                <div class="reservation-cta__actions">
+                    <a class="btn btn--primary" href="reservation.html">احجز طاولة</a>
+                    <a class="btn btn--outline" href="menu.html">شاهد القائمة</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         التذييل - Footer
+         ============================================================ -->
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+
+            <div class="site-footer__brand">
+                <img src="assets/images/logo.svg" width="64" height="64"
+                     alt="شعار مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                <p class="site-footer__tagline">
+                    مطبخ يمني أصيل يقدّم المندي والمظبي والفحسة والسلتة وأطباقاً شعبية بنكهة لا تُنسى.
+                </p>
+            </div>
+
+            <nav class="site-footer__nav" aria-label="روابط الموقع في التذييل">
+                <h2 class="site-footer__title">روابط الموقع</h2>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">قائمة الطعام</a></li>
+                    <li><a href="about.html">عن المطعم</a></li>
+                    <li><a href="index.html#offers">العروض</a></li>
+                    <li><a href="reservation.html">الحجوزات</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-footer__social">
+                <h2 class="site-footer__title">تابعنا</h2>
+<ul>
+                    <li><a href="#" rel="noopener" aria-label="صفحة المطعم على فيسبوك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إنستغرام">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إكس (تويتر)">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.53 3h3.04l-6.63 7.58L21.75 21h-6.1l-4.78-6.25L5.4 21H2.36l7.09-8.1L2.25 3h6.26l4.32 5.71L17.53 3Zm-1.07 16.15h1.69L7.62 4.76H5.81l10.65 14.39Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على تيك توك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.6 2h-2.9v13.2a2.5 2.5 0 1 1-2.5-2.5c.24 0 .47.04.7.11V9.7a5.6 5.6 0 1 0 4.6 5.5V8.9a6.4 6.4 0 0 0 3.8 1.24V7.2a3.6 3.6 0 0 1-3.7-3.6V2Z"/></svg>
+                    </a></li>
+                    <li><a href="https://wa.me/966501234567" rel="noopener" aria-label="تواصل عبر واتساب">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22.5l5.85-1.53a9.8 9.8 0 0 0 4.19.94h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.02-5.1-2.88-6.96A9.77 9.77 0 0 0 12.04 2Zm0 17.9h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.08.8.82-3-.19-.31a8.06 8.06 0 0 1-1.24-4.32c0-4.48 3.66-8.13 8.15-8.13a8.1 8.1 0 0 1 8.13 8.14c0 4.48-3.66 8.13-8.14 8.13Zm4.46-6.1c-.24-.13-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.77.97-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.7-.14-.24-.01-.37.11-.5.11-.11.25-.28.37-.42.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.75-1.82-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.31-.22.24-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.72 2.62 4.16 3.67.58.25 1.04.4 1.39.51.59.19 1.12.16 1.54.1.47-.07 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.46-.29Z"/></svg>
+                    </a></li>
+                </ul>
+            </div>
+
+            <div class="site-footer__contact">
+                <h2 class="site-footer__title">معلومات التواصل</h2>
+                <ul>
+                    <li><a href="tel:+966501234567" dir="ltr">+966 50 123 4567</a></li>
+                    <li><a href="mailto:info@almonyemen.com" dir="ltr">info@almonyemen.com</a></li>
+                    <li>
+                        <address>العلا، المملكة العربية السعودية</address>
+                    </li>
+                    <li>السبت - الخميس: <span dir="ltr">10:00 ص - 11:00 م</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="site-footer__bottom">
+            <p>© 2026 مطعم اليمن الأصيل. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript للواجهة فقط - المرحلة الثالثة -->
+    <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- الوضع الليلي: تفعيل قبل الرسم لمنع الوميض -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('aly_theme');
+                if (t !== 'dark' && t !== 'light') {
+                    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- ==================== SEO ==================== -->
+    <title>قائمة الطعام | مطعم اليمن الأصيل - مندي ومظبي ومعصوب</title>
+    <meta name="description" content="قائمة طعام مطعم اليمن الأصيل الكاملة: المندي، المظبي، المدفون، الفحسة، السلتة، الشفوت، المعصوب، الأجبان، الأسماك، المقبلات والمشروبات والحلويات مع الأسعار.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_YE">
+    <meta property="og:site_name" content="مطعم اليمن الأصيل">
+    <meta property="og:title" content="قائمة الطعام | مطعم اليمن الأصيل">
+    <meta property="og:description" content="أكثر من 40 طبقاً يمنياً أصلياً بأسعار واضحة، من المندي والمظبي إلى الفحسة والسلتة والحلويات.">
+    <meta property="og:image" content="assets/images/category-mandi.webp">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="قائمة الطعام | مطعم اليمن الأصيل">
+    <meta name="twitter:description" content="أكثر من 40 طبقاً يمنياً أصيلاً بأسعار واضحة، من المندي والمظبي إلى الحلويات.">
+    <meta name="twitter:image" content="assets/images/category-mandi.webp">
+    <meta name="theme-color" content="#A5642D">
+    <link rel="canonical" href="menu.html">
+
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Menu",
+        "name": "قائمة مطعم اليمن الأصيل",
+        "url": "menu.html",
+        "inLanguage": "ar",
+        "hasMenuSection": [
+            { "@type": "MenuSection", "name": "المقبلات" },
+            { "@type": "MenuSection", "name": "السلطات" },
+            { "@type": "MenuSection", "name": "الفطور" },
+            { "@type": "MenuSection", "name": "السلتة" },
+            { "@type": "MenuSection", "name": "الفحسة" },
+            { "@type": "MenuSection", "name": "الشفوت" },
+            { "@type": "MenuSection", "name": "المعصوب" },
+            { "@type": "MenuSection", "name": "الأكلات الشعبية" },
+            { "@type": "MenuSection", "name": "المندي" },
+            { "@type": "MenuSection", "name": "المظبي" },
+            { "@type": "MenuSection", "name": "المدفون" },
+            { "@type": "MenuSection", "name": "اللحوم" },
+            { "@type": "MenuSection", "name": "الدجاج" },
+            { "@type": "MenuSection", "name": "الأسماك" },
+            { "@type": "MenuSection", "name": "المشروبات" },
+            { "@type": "MenuSection", "name": "الحلويات" }
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "index.html" },
+            { "@type": "ListItem", "position": 2, "name": "قائمة الطعام", "item": "menu.html" }
+        ]
+    }
+    </script>
+
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+
+    <!-- المرحلة الثانية: CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- ============================================================
+         الترويسة الرئيسية - Header (نفس ترويسة الصفحة الرئيسية)
+         ============================================================ -->
+    <header class="site-header" id="top">
+        <div class="container site-header__inner">
+
+            <div class="site-brand">
+                <a class="site-brand__link" href="index.html" aria-label="مطعم اليمن الأصيل - الصفحة الرئيسية">
+                    <img class="site-brand__logo" src="assets/images/logo.svg" width="72" height="72"
+                         alt="شعار مطعم اليمن الأصيل">
+                    <span class="site-brand__name">
+                        <strong>مطعم اليمن الأصيل</strong>
+                        <small>مطبخ يمني أصيل</small>
+                    </span>
+                </a>
+            </div>
+
+            <!-- قائمة الهاتف: تعمل بالكامل عبر CSS دون JavaScript -->
+            <input class="mobile-menu-checkbox" type="checkbox" id="mobile-menu-toggle"
+                   aria-controls="primary-navigation">
+            <label class="mobile-menu-toggle" for="mobile-menu-toggle">
+                <span>القائمة</span>
+            </label>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="التنقل الرئيسي">
+                <ul class="primary-nav__list">
+                    <li><a class="primary-nav__link" href="index.html">الرئيسية</a></li>
+                    <li><a class="primary-nav__link is-active" href="menu.html" aria-current="page">قائمة الطعام</a></li>
+                    <li><a class="primary-nav__link" href="about.html">عن المطعم</a></li>
+                    <li><a class="primary-nav__link" href="index.html#offers">العروض</a></li>
+                    <li><a class="primary-nav__link" href="reservation.html">الحجوزات</a></li>
+                    <li><a class="primary-nav__link" href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-header__actions">
+                <button class="cart-link" type="button" data-cart-toggle aria-expanded="false" aria-controls="cart-drawer" aria-label="سلة الطلبات">
+                    <svg class="cart-link__icon" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <path d="M2.5 3h2.2l2.5 11.4a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.25L21 7.2H6.1"/>
+                        <circle cx="9.5" cy="20" r="1.5"/>
+                        <circle cx="17.5" cy="20" r="1.5"/>
+                    </svg>
+                    <span class="cart-link__count" data-cart-count aria-live="polite">0</span>
+                </button>
+                <a class="btn btn--ghost" href="contact.html">اتصل بنا</a>
+                <a class="btn btn--primary" href="menu.html">اطلب الآن</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ==================== ترويسة الصفحة ==================== -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="مسار التنقل">
+                    <ol>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li aria-current="page">قائمة الطعام</li>
+                    </ol>
+                </nav>
+
+                <h1 id="page-title">قائمة الطعام</h1>
+                <p class="page-header__description">
+                    قائمة كاملة من الأطباق اليمنية الأصيلة، تُحضّر طازجة يومياً. اختر ما لذ وطاب،
+                    وأضف أطباقك المفضلة إلى طلبك بسهولة.
+                </p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             البحث والتصفية - مساحة مخصصة للربط مع JavaScript لاحقاً
+             ============================================================ -->
+        <section class="menu-filters-section" aria-labelledby="filters-title">
+            <div class="container">
+
+                <h2 class="visually-hidden" id="filters-title">البحث والتصفية</h2>
+
+                <!--
+                    النموذج التالي هيكل فقط (HTML).
+                    في المرحلة الثالثة سيتم ربطه بـ JavaScript لفلترة الأطباق دون إعادة تحميل الصفحة،
+                    أو بالـ PHP لعامل Filter في عنوان URL.
+                -->
+                <form class="menu-filters" role="search" method="get" action="menu.html">
+
+                    <div class="form-field">
+                        <label for="filter-search">ابحث عن طبق</label>
+                        <input type="search" id="filter-search" name="q" placeholder="مثال: مندي"
+                               autocomplete="off">
+                    </div>
+
+                    <div class="form-field visually-hidden">
+                        <label for="filter-category">التصنيف</label>
+                        <select id="filter-category" name="category">
+                            <option value="">كل التصنيفات</option>
+                            <option value="breakfast">الفطور</option>
+                            <option value="mandi">المندي</option>
+                            <option value="madhbi">المظبي</option>
+                            <option value="madoon">المدفون</option>
+                            <option value="fahsa">الفحسة</option>
+                            <option value="saltah">السلتة</option>
+                            <option value="shafot">الشفوت</option>
+                            <option value="maassob">المعصوب</option>
+                            <option value="meats">اللحوم</option>
+                            <option value="chicken">الدجاج</option>
+                            <option value="fish">الأسماك</option>
+                            <option value="traditional">الأكلات الشعبية</option>
+                            <option value="appetizers">المقبلات</option>
+                            <option value="salads">السلطات</option>
+                            <option value="drinks">المشروبات</option>
+                            <option value="desserts">الحلويات</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="filter-sort">ترتيب حسب</label>
+                        <select id="filter-sort" name="sort">
+                            <option value="default">الترتيب الافتراضي</option>
+                            <option value="price-asc">السعر: من الأقل للأعلى</option>
+                            <option value="price-desc">السعر: من الأعلى للأقل</option>
+                            <option value="popular">الأكثر طلباً</option>
+                            <option value="name-asc">الاسم: أ - ي</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field form-field--actions">
+                        <button class="btn btn--primary" type="submit">تطبيق</button>
+                        <a class="btn btn--ghost" href="menu.html">إعادة تعيين</a>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             روابط سريعة للتصنيفات
+             ============================================================ -->
+        <aside class="menu-categories-nav" aria-labelledby="cats-title">
+            <div class="container">
+                <h2 id="cats-title">أقسام القائمة</h2>
+                <ul class="menu-categories-nav__list">
+<li><a href="#appetizers">المقبلات</a></li>
+                    <li><a href="#salads">السلطات</a></li>
+                    <li><a href="#breakfast">الفطور</a></li>
+                    <li><a href="#saltah">السلتة</a></li>
+                    <li><a href="#fahsa">الفحسة</a></li>
+                    <li><a href="#shafot">الشفوت</a></li>
+                    <li><a href="#maassob">المعصوب</a></li>
+                    <li><a href="#traditional">الأكلات الشعبية</a></li>
+                    <li><a href="#mandi">المندي</a></li>
+                    <li><a href="#madhbi">المظبي</a></li>
+                    <li><a href="#madoon">المدفون</a></li>
+                    <li><a href="#meats">اللحوم</a></li>
+                    <li><a href="#chicken">الدجاج</a></li>
+                    <li><a href="#fish">الأسماك</a></li>
+                    <li><a href="#drinks">المشروبات</a></li>
+                    <li><a href="#desserts">الحلويات</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- ============================================================
+             الأطباق الرئيسية
+             ============================================================ -->
+                <!-- ============================================================
+             المقبلات
+             ============================================================ -->
+<section class="menu-section" id="appetizers" aria-labelledby="appetizers-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="appetizers-title">المقبلات</h2>
+                    <p>بداية وجبة مميزة مع مقبلات خفيفة ومقرمشة.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="hummus" data-category="appetizers">
+                        <article>
+                            <a class="card__media" href="product.html?id=hummus" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-hummus.webp" width="480" height="360"
+                                     alt="حمص بالطحينة" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">حمص بالطحينة</h3>
+                                <p class="card__text">حمص كريمي مع طحينة وزيت زيتون وحبة البركة.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>25</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=hummus">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+<li class="card card--dish" data-id="french-fries" data-category="appetizers">
+                        <article>
+                            <a class="card__media" href="product.html?id=french-fries" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-french-fries.webp" width="480" height="360"
+                                     alt="بطاطس مقرمشة" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">بطاطس مقرمشة</h3>
+                                <p class="card__text">بطاطس مقلية مقرمشة مع كاتشب أو طحينة.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>20</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=french-fries">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             السلطات
+             ============================================================ -->
+<section class="menu-section" id="salads" aria-labelledby="salads-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="salads-title">السلطات</h2>
+                    <p>خضار طازجة يومياً مع صلصات تُحضّر في مطبخنا.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="yemeni-salad" data-category="salads">
+                        <article>
+                            <a class="card__media" href="product.html?id=yemeni-salad" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-yemeni-salad.webp" width="480" height="360"
+                                     alt="سلطة يمنية طازجة" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">سلطة يمنية</h3>
+                                <p class="card__text">خضار طازجة مع بقدونس وليمون وصلصة بيضاء.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>25</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=yemeni-salad">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="arabic-salad" data-category="salads">
+                        <article>
+                            <a class="card__media" href="product.html?id=arabic-salad" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-arabic-salad.webp" width="480" height="360"
+                                     alt="سلطة عربية" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">سلطة عربية</h3>
+                                <p class="card__text">خضار مشوية مع حمص وطماطم وصلصة لبن.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>25</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=arabic-salad">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="fattoush" data-category="salads">
+                        <article>
+                            <a class="card__media" href="product.html?id=fattoush" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-fattoush.webp" width="480" height="360"
+                                     alt="سلطة فتوش" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">سلطة فتوش</h3>
+                                <p class="card__text">خضار طازجة مع خبز مقرمش ودبس الرمان.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>30</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=fattoush">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             الفطور
+             ============================================================ -->
+<section class="menu-section" id="breakfast" aria-labelledby="breakfast-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="breakfast-title">الفطور</h2>
+                    <p>بداية يوم يمنية دافئة بنكهة الأصالة.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="breakfast-thawr" data-category="breakfast">
+                        <article>
+                            <a class="card__media" href="product.html?id=breakfast-thawr" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-breakfast-thawr.webp" width="480" height="360"
+                                     alt="فطور يمني شامل مع التمر والخبز والبيض" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">فطور يمني شامل</h3>
+                                <p class="card__text">تمر، خبز يمني، بيض، لبن وقهوة يمنية في طبق واحد.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>35</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=breakfast-thawr">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="fatteh-dates" data-category="breakfast">
+                        <article>
+                            <a class="card__media" href="product.html?id=fatteh-dates" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-fatteh-dates.webp" width="480" height="360"
+                                     alt="فتة يمنية بالتمر" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">فتة يمنية بالتمر</h3>
+                                <p class="card__text">خبز مقرمش مع تمر وطحينة وبهارات دافئة.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>25</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=fatteh-dates">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="eggs-tahini" data-category="breakfast">
+                        <article>
+                            <a class="card__media" href="product.html?id=eggs-tahini" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-eggs-tahini.webp" width="480" height="360"
+                                     alt="بيض مقلي مع الطحينة" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">بيض مقلي بالطحينة</h3>
+                                <p class="card__text">بيض مقلي مقرمش يُقدَّم مع طحينة وخبز طازج.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>20</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=eggs-tahini">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             السلتة
+             ============================================================ -->
+<section class="menu-section" id="saltah" aria-labelledby="saltah-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="saltah-title">السلتة</h2>
+                    <p>لحم يُطبخ ببطء مع الخضار والمقبلات، ويصاحب الأرز دائماً.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="saltah-meat" data-category="saltah">
+                        <article>
+                            <a class="card__media" href="product.html?id=saltah-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-saltah.webp" width="480" height="360"
+                                     alt="سلتة يمنية بلحم طري" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">سلتة يمنية</h3>
+                                <p class="card__text">لحم يُطبخ ببطء مع الخضار والمقبلات، طبق العائلات الأول.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>40</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=saltah-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="saltah-chicken" data-category="saltah">
+                        <article>
+                            <a class="card__media" href="product.html?id=saltah-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-saltah-chicken.webp" width="480" height="360"
+                                     alt="سلتة دجاج يمنية" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">سلتة دجاج</h3>
+                                <p class="card__text">دجاج ببطء مع الخضار والمقبلات والطماطم.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>35</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=saltah-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             الفحسة
+             ============================================================ -->
+<section class="menu-section" id="fahsa" aria-labelledby="fahsa-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="fahsa-title">الفحسة</h2>
+                    <p>طبق اللحم المهروس مع المسخن، من أطباق البيت اليمنية الأولى.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="fahsa-meat" data-category="fahsa">
+                        <article>
+                            <a class="card__media" href="product.html?id=fahsa-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-fahsa.webp" width="480" height="360"
+                                     alt="فحسة يمنية من اللحم والمسخن" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">فحسة يمنية</h3>
+                                <p class="card__text">لحم مهروس يُطبخ على نار هادئة مع المسخن ومرق مركز.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>45</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=fahsa-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="fahsa-chicken" data-category="fahsa">
+                        <article>
+                            <a class="card__media" href="product.html?id=fahsa-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-fahsa-chicken.webp" width="480" height="360"
+                                     alt="فحسة دجاج يمنية" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">فحسة دجاج</h3>
+                                <p class="card__text">دجاج مهروس مع المسخن والبصل، طعام شتوي دافئ.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>40</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=fahsa-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             الشفوت
+             ============================================================ -->
+<section class="menu-section" id="shafot" aria-labelledby="shafot-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="shafot-title">الشفوت</h2>
+                    <p>أطباق فرن أرضي تُشوى ببطاء وتُقدَّم ساخنة مع الخبز.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="shafot-chicken" data-category="shafot">
+                        <article>
+                            <a class="card__media" href="product.html?id=shafot-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-shafot.webp" width="480" height="360"
+                                     alt="شفوت دجاج يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">شفوت دجاج</h3>
+                                <p class="card__text">دجاج مشوي ببطء مع طماطم وبصل وبهارات يمنية أصيلة.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>70</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=shafot-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="shafot-meat" data-category="shafot">
+                        <article>
+                            <a class="card__media" href="product.html?id=shafot-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-shafot-meat.webp" width="480" height="360"
+                                     alt="شفوت لحم يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">شفوت لحم</h3>
+                                <p class="card__text">قطع لحم طرية تُشوى في الفرن الأرضي حتى النضج الكامل.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>95</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=shafot-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             المعصوب
+             ============================================================ -->
+<section class="menu-section" id="maassob" aria-labelledby="maassob-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="maassob-title">المعصوب</h2>
+                    <p>أرز بسمتي بالدجاج مع صلصة السمسم بنكهة الصنع الأصيل.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="maassob-chicken" data-category="maassob">
+                        <article>
+                            <a class="card__media" href="product.html?id=maassob-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-maassob-chicken.webp" width="480" height="360"
+                                     alt="معصوب دجاج يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">معصوب دجاج</h3>
+                                <p class="card__text">أرز بسمتي بالدجاج مع بصل مجفف وصلصة السمسم.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>50</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=maassob-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="maassob-meat" data-category="maassob">
+                        <article>
+                            <a class="card__media" href="product.html?id=maassob-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-maassob-meat.webp" width="480" height="360"
+                                     alt="معصوب لحم يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">معصوب لحم</h3>
+                                <p class="card__text">أرز بسمتي باللحم مع الزبيبوجوز الهند وصلصة السمسم.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>65</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=maassob-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             الأكلات الشعبية
+             ============================================================ -->
+<section class="menu-section" id="traditional" aria-labelledby="traditional-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="traditional-title">الأكلات الشعبية</h2>
+                    <p>أطباق بيوتية يحبها الجميع، ومتوفرة دائماً على الطاولة.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="lentil-soup" data-category="traditional">
+                        <article>
+                            <a class="card__media" href="product.html?id=lentil-soup" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-lentil-soup.webp" width="480" height="360"
+                                     alt="شوربة عدس يمنية" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">شوربة عدس يمنية</h3>
+                                <p class="card__text">عدس مطبوخ بالبهارات مع البصل ودهن العسل.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>25</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=lentil-soup">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="eggs-spiced" data-category="traditional">
+                        <article>
+                            <a class="card__media" href="product.html?id=eggs-spiced" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-eggs-spiced.webp" width="480" height="360"
+                                     alt="بيض بالبهارات" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">بيض بالبهارات</h3>
+                                <p class="card__text">بيض مسلوق مع بهارات وبصل وطماطم.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>30</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=eggs-spiced">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="traditional-platter" data-category="traditional">
+                        <article>
+                            <a class="card__media" href="product.html?id=traditional-platter" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-traditional-platter.webp" width="480" height="360"
+                                     alt="طبق أكلات شعبية يمنية" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">طبق الأكلات الشعبية</h3>
+                                <p class="card__text">تشكيلة من الأطباق البيوتية اليمنية في طبق واحد.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>90</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=traditional-platter">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             مختارات الشيف
+             ============================================================ -->
+        <!-- ============================================================
+             المندي
+             ============================================================ -->
+<section class="menu-section" id="mandi" aria-labelledby="mandi-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="mandi-title">المندي</h2>
+                    <p>طبق اليمن الأول، يُشوى ببطء ويُقدَّم مع أرز بسمتي فاخر.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="madi-meat" data-category="mandi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madi-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-mandi-meat.webp" width="480" height="360"
+                                     alt="مندي لحم يمني محمر مع الأرز" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مندي لحم</h3>
+                                <p class="card__text">لحم بقري طازج يُشوى على الفحم مع أرز بسمتي وبخار الفلفل اليماني.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>85</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=madi-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="madi-chicken" data-category="mandi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madi-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-mandi-chicken.webp" width="480" height="360"
+                                     alt="مندي دجاج يمني مع الأرز" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مندي دجاج</h3>
+                                <p class="card__text">دجاج مندي طري مع أرز بسمتي بالبهارات اليمانية.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>65</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=madi-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="madi-lamb" data-category="mandi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madi-lamb" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-mandi-lamb.webp" width="480" height="360"
+                                     alt="مندي ضأن يمني فاخر" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مندي ضأن</h3>
+                                <p class="card__text">قطع ضأن فاخرة تُشوى ببطيء وتُقدَّم مع الأرز والصوص.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>120</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=madi-lamb">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             المظبي
+             ============================================================ -->
+<section class="menu-section" id="madhbi" aria-labelledby="madhbi-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="madhbi-title">المظبي</h2>
+                    <p>لحم أو دجاج أو سمك يُشوى على الحطب ويُقدَّم مع الأرز.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="madhbi-chicken" data-category="madhbi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madhbi-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-madhbi-chicken.webp" width="480" height="360"
+                                     alt="مظبي دجاج يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مظبي دجاج</h3>
+                                <p class="card__text">دجاج يُشوى على الحطب مع بهارات الفلفل اليماني والبخار.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>50</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=madhbi-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="madhbi-meat" data-category="madhbi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madhbi-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-madhbi-meat.webp" width="480" height="360"
+                                     alt="مظبي لحم يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مظبي لحم</h3>
+                                <p class="card__text">قطع لحم طرية تُشوى على الحطب وتُقدَّم مع خبز التنور.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>75</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=madhbi-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="madhbi-fish" data-category="madhbi">
+                        <article>
+                            <a class="card__media" href="product.html?id=madhbi-fish" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-madhbi-fish.webp" width="480" height="360"
+                                     alt="مظبي سمك يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مظبي سمك</h3>
+                                <p class="card__text">فيليه سمك طازج مشوي على الحطب مع بصل وطماطم.</p>
+                                <p class="dish__status dish__status--unavailable">غير متوفر حالياً</p>
+                                <p class="card__price"><span>70</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=madhbi-fish">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             المدفون
+             ============================================================ -->
+<section class="menu-section" id="madoon" aria-labelledby="madoon-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="madoon-title">المدفون</h2>
+                    <p>لحم أو دجاج يُدفن في فرن الأرضي حتى ينضج بلا ماء.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="madoon-meat" data-category="madoon">
+                        <article>
+                            <a class="card__media" href="product.html?id=madoon-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-madoon-meat.webp" width="480" height="360"
+                                     alt="مدفون لحم يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مدفون لحم</h3>
+                                <p class="card__text">لحم يُدفن في حفرة الأرض مع البهارات ويُقدَّم ساخناً.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>95</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=madoon-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="madoon-chicken" data-category="madoon">
+                        <article>
+                            <a class="card__media" href="product.html?id=madoon-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-madoon-chicken.webp" width="480" height="360"
+                                     alt="مدفون دجاج يمني" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">مدفون دجاج</h3>
+                                <p class="card__text">دجاج مدفون ببطء مع أرز وخضار مطبوخة في الفرن الأرضي.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>70</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=madoon-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             اللحوم
+             ============================================================ -->
+<section class="menu-section" id="meats" aria-labelledby="meats-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="meats-title">اللحوم</h2>
+                    <p>مشاوٍ وكباب تُحضّر يومياً على طريقة يمنية أصيلة.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="kebab-yemeni" data-category="meats">
+                        <article>
+                            <a class="card__media" href="product.html?id=kebab-yemeni" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-kebab-yemeni.webp" width="480" height="360"
+                                     alt="كباب يمني مشوي" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">كباب يمني</h3>
+                                <p class="card__text">لحم مفروم بالبهارات يُشوى على الفحم ويُقدَّم مع خبز التنور.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>80</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=kebab-yemeni">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="grilled-meat" data-category="meats">
+                        <article>
+                            <a class="card__media" href="product.html?id=grilled-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-grilled-meat.webp" width="480" height="360"
+                                     alt="لحم مشوي على الفحم" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">لحم مشوي</h3>
+                                <p class="card__text">قطع لحم شاورما مشوية على الفحم مع بهارات وبصل.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>110</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=grilled-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="fatteh-meat" data-category="meats">
+                        <article>
+                            <a class="card__media" href="product.html?id=fatteh-meat" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-fatteh-meat.webp" width="480" height="360"
+                                     alt="فتة لحم بالخبز" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">فتة لحم بالخبز</h3>
+                                <p class="card__text">خبز مقرمش مع لحم مطبوخ وصلصة الطحينة والليمون.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>75</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=fatteh-meat">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             الدجاج
+             ============================================================ -->
+<section class="menu-section" id="chicken" aria-labelledby="chicken-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="chicken-title">الدجاج</h2>
+                    <p>وصفات دجاج مشوية ومقرمشة بمذاق يمني خالص.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="crispy-chicken" data-category="chicken">
+                        <article>
+                            <a class="card__media" href="product.html?id=crispy-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-crispy-chicken.webp" width="480" height="360"
+                                     alt="دجاج مقرمش" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">دجاج مقرمش</h3>
+                                <p class="card__text">قطع دجاج مقرمشة مع صلصة الثوم والبقدونس.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>65</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=crispy-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="chicken-wings" data-category="chicken">
+                        <article>
+                            <a class="card__media" href="product.html?id=chicken-wings" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-chicken-wings.webp" width="480" height="360"
+                                     alt="أجنحة دجاج مقرمشة" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">أجنحة دجاج مقرمشة</h3>
+                                <p class="card__text">ست قطع أجنحة مقرمشة مع صوص الفلفل اليماني.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>50</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=chicken-wings">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="chicken-charcoal" data-category="chicken">
+                        <article>
+                            <a class="card__media" href="product.html?id=chicken-charcoal" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-chicken-charcoal.webp" width="480" height="360"
+                                     alt="دجاج مشوي على الفحم" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">دجاج مشوي على الفحم</h3>
+                                <p class="card__text">نصف دجاجة مشوية على الفحم مع بهارات وقدونس.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>70</span> ر.س</p>
+                                <div class="card__actions">
+<a class="btn btn--outline" href="product.html?id=chicken-charcoal">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="matbaj-chicken" data-category="chicken">
+                        <article>
+                            <a class="card__media" href="product.html?id=matbaj-chicken" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-matbaj-chicken.webp" width="480" height="360"
+                                     alt="متبل دجاج" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">متبل دجاج</h3>
+                                <p class="card__text">دجاج مشوي مع الطماطم والبهارات الحارة وزيت الزيتون.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>35</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=matbaj-chicken">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             الأسماك
+             ============================================================ -->
+<section class="menu-section" id="fish" aria-labelledby="fish-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="fish-title">الأسماك</h2>
+                    <p>أسماك طازجة من سواحل اليمن، مشوية أو مقرمشة.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="fish-lemon" data-category="fish">
+                        <article>
+                            <a class="card__media" href="product.html?id=fish-lemon" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-fish-lemon.webp" width="480" height="360"
+                                     alt="فيليه سمك بالليمون" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">فيليه سمك بالليمون</h3>
+                                <p class="card__text">فيليه سمك طازج مشوي مع الليمون والطحينة.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>75</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=fish-lemon">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="grilled-fish" data-category="fish">
+                        <article>
+                            <a class="card__media" href="product.html?id=grilled-fish" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-grilled-fish.webp" width="480" height="360"
+                                     alt="سمك مشوي" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">سمك مشوي</h3>
+                                <p class="card__text">سمك كامل يُشوى على الفحم مع خضار مشوية.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>80</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=grilled-fish">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="srimp" data-category="fish">
+                        <article>
+                            <a class="card__media" href="product.html?id=srimp" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/dish-srimp.webp" width="480" height="360"
+                                     alt="جمبري مقرمش" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">جمبري مقرمش</h3>
+                                <p class="card__text">جمبري طازج مقرمش مع صلصة الثوم والليمون.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>95</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=srimp">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             المشروبات
+             ============================================================ -->
+<section class="menu-section" id="drinks" aria-labelledby="drinks-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="drinks-title">المشروبات</h2>
+                    <p>قهوة يمنية أصيلة، شاي، وعصائر طازجة.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="yemeni-coffee" data-category="drinks">
+                        <article>
+                            <a class="card__media" href="product.html?id=yemeni-coffee" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/drink-yemeni-coffee.webp" width="480" height="360"
+                                     alt="قهوة يمنية في فنجان" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">قهوة يمنية</h3>
+                                <p class="card__text">قهوة يمنية محمّصة بالهيل مع زبادي، تُقدَّم ساخنة.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>15</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=yemeni-coffee">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="tea-milk" data-category="drinks">
+                        <article>
+                            <a class="card__media" href="product.html?id=tea-milk" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/drink-tea-milk.webp" width="480" height="360"
+                                     alt="شاي يمني بلبن" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">شاي بلبن</h3>
+                                <p class="card__text">شاي أحمر بالحليب على الطريقة اليمنية التقليدية.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>15</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=tea-milk">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="mango-juice" data-category="drinks">
+                        <article>
+                            <a class="card__media" href="product.html?id=mango-juice" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/drink-mango-juice.webp" width="480" height="360"
+                                     alt="عصير مانجو طازج" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">عصير مانجو طازج</h3>
+                                <p class="card__text">مانجو طبيعي 100% بدون سكر مضاف.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>25</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=mango-juice">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="yogurt" data-category="drinks">
+                        <article>
+                            <a class="card__media" href="product.html?id=yogurt" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/drink-yogurt.webp" width="480" height="360"
+                                     alt="زبادي يمني بارد" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">زبادي يمني</h3>
+                                <p class="card__text">زبادي طبيعي بارد مع العسل والمكسرات.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>15</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=yogurt">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             الحلويات
+             ============================================================ -->
+<section class="menu-section" id="desserts" aria-labelledby="desserts-title">
+            <div class="container">
+                <header class="menu-section__header">
+                    <h2 id="desserts-title">الحلويات</h2>
+                    <p>حلويات يمنية تقليدية بمذاق التمر والجوز والفانيلا.</p>
+                </header>
+
+                <ul class="grid grid--cards">
+                    <li class="card card--dish" data-id="kunafa" data-category="desserts">
+                        <article>
+                            <a class="card__media" href="product.html?id=kunafa" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/sweet-kunafa.webp" width="480" height="360"
+                                     alt="كنافة يمنية بالجبن" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">كنافة يمنية</h3>
+                                <p class="card__text">كنافة بالجبن مع القطر والفانيلا والفستق الحلبي.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>30</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=kunafa">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="dates-walnut" data-category="desserts">
+                        <article>
+                            <a class="card__media" href="product.html?id=dates-walnut" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/sweet-dates-walnut.webp" width="480" height="360"
+                                     alt="حلوى التمر والجوز" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">تمر وجوز</h3>
+                                <p class="card__text">تمر برحي محشو بالجوز ومغموس بالقشطة.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>25</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=dates-walnut">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="zalabiya" data-category="desserts">
+                        <article>
+                            <a class="card__media" href="product.html?id=zalabiya" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/sweet-zalabiya.webp" width="480" height="360"
+                                     alt="زلابية بالقطر" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">زلابية</h3>
+                                <p class="card__text">زلابية مقرمشة مغموسة بالقطر مع قليل من الليمون.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>20</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=zalabiya">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li class="card card--dish" data-id="arseeya" data-category="desserts">
+                        <article>
+                            <a class="card__media" href="product.html?id=arseeya" tabindex="-1" aria-hidden="true">
+                                <img src="assets/images/sweet-arseeya.webp" width="480" height="360"
+                                     alt="عرسية يمنية" loading="lazy" decoding="async">
+                            </a>
+                            <div class="card__body">
+                                <h3 class="card__title">عرسية</h3>
+                                <p class="card__text">أرز بالحليب مع التمر وماء الورد.</p>
+                                <p class="dish__status dish__status--available">متوفر</p>
+                                <p class="card__price"><span>25</span> ر.س</p>
+                                <div class="card__actions">
+                                    <a class="btn btn--outline" href="product.html?id=arseeya">عرض التفاصيل</a>
+                                    <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== دعوة للطلب ==================== -->
+        <section class="section menu-order-cta" aria-labelledby="menu-cta-title">
+            <div class="container">
+                <h2 class="section__title" id="menu-cta-title">جاهز لتجربة المذاق اليمني؟</h2>
+                <p class="section__subtitle">اطلب عبر الموقع أو احجز طاولتك الآن ونتولى الباقي.</p>
+                <div class="reservation-cta__actions">
+                    <a class="btn btn--primary" href="reservation.html">احجز طاولة</a>
+                    <a class="btn btn--outline" href="contact.html">اطلب عبر الهاتف</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         التذييل - Footer
+         ============================================================ -->
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+
+            <div class="site-footer__brand">
+                <img src="assets/images/logo.svg" width="64" height="64"
+                     alt="شعار مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                <p class="site-footer__tagline">
+                    مطبخ يمني أصيل يقدّم المندي والمظبي والفحسة والسلتة وأطباقاً شعبية بنكهة لا تُنسى.
+                </p>
+            </div>
+
+            <nav class="site-footer__nav" aria-label="روابط الموقع في التذييل">
+                <h2 class="site-footer__title">روابط الموقع</h2>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">قائمة الطعام</a></li>
+                    <li><a href="about.html">عن المطعم</a></li>
+                    <li><a href="index.html#offers">العروض</a></li>
+                    <li><a href="reservation.html">الحجوزات</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-footer__social">
+                <h2 class="site-footer__title">تابعنا</h2>
+<ul>
+                    <li><a href="#" rel="noopener" aria-label="صفحة المطعم على فيسبوك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إنستغرام">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إكس (تويتر)">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.53 3h3.04l-6.63 7.58L21.75 21h-6.1l-4.78-6.25L5.4 21H2.36l7.09-8.1L2.25 3h6.26l4.32 5.71L17.53 3Zm-1.07 16.15h1.69L7.62 4.76H5.81l10.65 14.39Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على تيك توك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.6 2h-2.9v13.2a2.5 2.5 0 1 1-2.5-2.5c.24 0 .47.04.7.11V9.7a5.6 5.6 0 1 0 4.6 5.5V8.9a6.4 6.4 0 0 0 3.8 1.24V7.2a3.6 3.6 0 0 1-3.7-3.6V2Z"/></svg>
+                    </a></li>
+                    <li><a href="https://wa.me/966501234567" rel="noopener" aria-label="تواصل عبر واتساب">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22.5l5.85-1.53a9.8 9.8 0 0 0 4.19.94h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.02-5.1-2.88-6.96A9.77 9.77 0 0 0 12.04 2Zm0 17.9h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.08.8.82-3-.19-.31a8.06 8.06 0 0 1-1.24-4.32c0-4.48 3.66-8.13 8.15-8.13a8.1 8.1 0 0 1 8.13 8.14c0 4.48-3.66 8.13-8.14 8.13Zm4.46-6.1c-.24-.13-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.77.97-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.7-.14-.24-.01-.37.11-.5.11-.11.25-.28.37-.42.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.75-1.82-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.31-.22.24-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.72 2.62 4.16 3.67.58.25 1.04.4 1.39.51.59.19 1.12.16 1.54.1.47-.07 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.46-.29Z"/></svg>
+                    </a></li>
+                </ul>
+            </div>
+
+            <div class="site-footer__contact">
+                <h2 class="site-footer__title">معلومات التواصل</h2>
+                <ul>
+                    <li><a href="tel:+966501234567" dir="ltr">+966 50 123 4567</a></li>
+                    <li><a href="mailto:info@almonyemen.com" dir="ltr">info@almonyemen.com</a></li>
+                    <li>
+                        <address>العلا، المملكة العربية السعودية</address>
+                    </li>
+                    <li>السبت - الخميس: <span dir="ltr">10:00 ص - 11:00 م</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="site-footer__bottom">
+            <p>© 2026 مطعم اليمن الأصيل. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript للواجهة فقط - المرحلة الثالثة -->
+    <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

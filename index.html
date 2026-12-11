@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- الوضع الليلي: تفعيل قبل الرسم لمنع الوميض -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('aly_theme');
+                if (t !== 'dark' && t !== 'light') {
+                    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- ==================== SEO ==================== -->
+    <title>مطعم اليمن الأصيل | مطبخ يمني أصيل - مندي ومظبي وفحسة</title>
+    <meta name="description" content="مطعم اليمن الأصيل: مطبخ يمني أصيل في العلا يقدم المندي والمظبي والفحسة والسلتة وأطباقاً يمنية أصيلة. احجز طاولتك أو اطلب عبر واتساب.">
+    <meta name="author" content="مطعم اليمن الأصيل">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#A5642D">
+
+    <!-- Open Graph / الشبكات الاجتماعية -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:locale" content="ar_YE">
+    <meta property="og:site_name" content="مطعم اليمن الأصيل">
+    <meta property="og:title" content="مطعم اليمن الأصيل | نكهة اليمن الأصيلة في كل لقمة">
+    <meta property="og:description" content="أشهى الأطباق اليمنية التقليدية، محضرة بعناية وبنكهة أصيلة: مندي، مظبي، فحسة، سلتة وأكثر.">
+    <meta property="og:image" content="assets/images/hero-yemeni-food.webp">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="600">
+    <link rel="canonical" href="index.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مطعم اليمن الأصيل | نكهة اليمن الأصيلة في كل لقمة">
+    <meta name="twitter:description" content="أشهى الأطباق اليمنية التقليدية: مندي، مظبي، فحسة، سلتة وأكثر.">
+    <meta name="twitter:image" content="assets/images/hero-yemeni-food.webp">
+
+    <!-- الأيقونة -->
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+
+    <!-- المرحلة الثانية: CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+    <link rel="preload" as="image" href="assets/images/hero-yemeni-food.webp" fetchpriority="high">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--
+        بيانات منظمة Schema.org لتحسين SEO (ليست JavaScript ولا تُنفَّذ في المتصفح)
+        سيتم لاحقاً توليدها ديناميكياً من PHP مع بيانات المطعم الحقيقية.
+    -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "مطعم اليمن الأصيل",
+        "description": "مطبخ يمني أصيل يقدم أطباقاً يمنية تقليدية مثل المندي والمظبي والفحسة والسلتة.",
+        "image": "assets/images/hero-yemeni-food.webp",
+        "telephone": "+966501234567",
+        "email": "info@almonyemen.com",
+        "priceRange": "$$",
+        "servesCuisine": ["Yemeni", "Arabic", "Middle Eastern"],
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "شارع الزبيري، مبنى رقم 12",
+            "addressLocality": "العلا",
+            "addressCountry": "YE"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "10:00",
+                "closes": "23:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Friday",
+                "opens": "14:00",
+                "closes": "23:00"
+            }
+        ],
+        "acceptsReservations": "True"
+    }
+    </script>
+</head>
+
+<body>
+    <!-- رابط تخطي التنقل لإمكانية الوصول (سيتم إخفاؤه عبر CSS في المرحلة الثانية) -->
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- ============================================================
+         الترويسة الرئيسية - Header
+         ============================================================ -->
+    <header class="site-header" id="top">
+        <div class="container site-header__inner">
+
+            <!-- الشعار واسم المطعم -->
+            <div class="site-brand">
+                <a class="site-brand__link" href="index.html" aria-label="مطعم اليمن الأصيل - الصفحة الرئيسية">
+                    <img class="site-brand__logo" src="assets/images/logo.svg" width="72" height="72"
+                         alt="شعار مطعم اليمن الأصيل">
+                    <span class="site-brand__name">
+                        <strong>مطعم اليمن الأصيل</strong>
+                        <small>مطبخ يمني أصيل</small>
+                    </span>
+                </a>
+            </div>
+
+            <!-- قائمة الهاتف: تعمل بالكامل عبر CSS دون JavaScript
+                 (checkbox مخفي + label). يمكن استبدالها بزر حقيقي عند إضافة JavaScript لاحقاً. -->
+            <input class="mobile-menu-checkbox" type="checkbox" id="mobile-menu-toggle"
+                   aria-controls="primary-navigation">
+            <label class="mobile-menu-toggle" for="mobile-menu-toggle">
+                <span>القائمة</span>
+            </label>
+
+            <!-- روابط التنقل الرئيسية -->
+            <nav class="primary-nav" id="primary-navigation" aria-label="التنقل الرئيسي">
+                <ul class="primary-nav__list">
+                    <li><a class="primary-nav__link is-active" href="index.html" aria-current="page">الرئيسية</a></li>
+                    <li><a class="primary-nav__link" href="menu.html">قائمة الطعام</a></li>
+                    <li><a class="primary-nav__link" href="about.html">عن المطعم</a></li>
+                    <li><a class="primary-nav__link" href="index.html#offers">العروض</a></li>
+                    <li><a class="primary-nav__link" href="reservation.html">الحجوزات</a></li>
+                    <li><a class="primary-nav__link" href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <!-- أزرار الإجراءات -->
+            <div class="site-header__actions">
+                <button class="cart-link" type="button" data-cart-toggle aria-expanded="false" aria-controls="cart-drawer" aria-label="سلة الطلبات">
+                    <svg class="cart-link__icon" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <path d="M2.5 3h2.2l2.5 11.4a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.25L21 7.2H6.1"/>
+                        <circle cx="9.5" cy="20" r="1.5"/>
+                        <circle cx="17.5" cy="20" r="1.5"/>
+                    </svg>
+                    <span class="cart-link__count" data-cart-count aria-live="polite">0</span>
+                </button>
+                <a class="btn btn--ghost" href="contact.html">اتصل بنا</a>
+                <a class="btn btn--primary" href="menu.html">اطلب الآن</a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ============================================================
+         المحتوى الرئيسي - Main
+         ============================================================ -->
+    <main id="main-content">
+
+        <!-- ==================== Hero ==================== -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+
+            <!-- القمرية اليمنية كخلفية زخرفية -->
+            <div class="hero__qamariya" aria-hidden="true">
+                <i class="hero__qamariya-row"></i>
+            </div>
+
+            <div class="container hero__inner">
+
+                <div class="hero__content">
+                    <p class="hero__eyebrow">
+                        <span class="badge">طعم أصيل منذ سنوات</span>
+                    </p>
+
+                    <h1 class="hero__title" id="hero-title">نكهة اليمن الأصيلة... في كل لقمة</h1>
+
+                    <p class="hero__description">
+                        أشهى الأطباق اليمنية التقليدية، محضرة بعناية وبنكهة أصيلة.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="menu.html">اطلب الآن</a>
+                        <a class="btn btn--outline" href="menu.html">شاهد المنيو</a>
+                    </div>
+
+                    <!-- أرقام سريعة: بيانات تجريبية قابلة للربط بقاعدة بيانات لاحقاً -->
+                    <ul class="hero__stats" aria-label="إحصائيات المطعم">
+                        <li><strong>+20</strong> سنة خبرة</li>
+                        <li><strong>+120</strong> طبق في القائمة</li>
+                        <li><strong>4.9</strong> تقييم العملاء</li>
+                    </ul>
+                </div>
+
+                <div class="hero__media">
+                    <img src="assets/images/hero-yemeni-food.webp" width="900" height="700"
+                         alt="طبق مندي لحم يمني ساخن يُقدَّم في مطعم اليمن الأصيل"
+                         fetchpriority="high" decoding="async">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== الأطباق المميزة ==================== -->
+        <section class="section featured-dishes" id="featured" aria-labelledby="featured-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="featured-title">أطباقنا المميزة</h2>
+                    <p class="section__subtitle">
+                        مختارات من أشهر أطباقنا اليمنية، تُعد يومياً بأجود المكونات الطازجة.
+                    </p>
+                </header>
+
+                <div class="grid grid--cards">
+
+                    <!-- طبق 1: مندي لحم -->
+                    <article class="card card--dish" data-id="madi-meat" data-category="mandi">
+                        <a class="card__media" href="product.html?id=madi-meat" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-mandi-meat.webp" width="480" height="360"
+                                 alt="مندي لحم يمني محمر يُقدَّم مع الأرز" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">مندي لحم</h3>
+                            <p class="card__text">
+                                لحم بقري طازج يُشوى على الفحم مع أرز بسمتي وبخار الفلفل اليماني.
+                            </p>
+                            <p class="card__price"><span>85</span> ر.س</p>
+                            <div class="card__actions">
+                                <a class="btn btn--outline" href="product.html?id=madi-meat">عرض التفاصيل</a>
+                                <button class="btn btn--primary" type="button" data-add-to-order>أضف للطلب</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- طبق 2: مظبي دجاج -->
+                    <article class="card card--dish" data-id="madhbi-chicken" data-category="madhbi">
+                        <a class="card__media" href="product.html?id=madhbi-chicken" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-madhbi-chicken.webp" width="480" height="360"
+                                 alt="مظبي دجاج يمني يُقدَّم في طبق نحاسي" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">مظبي دجاج</h3>
+                            <p class="card__text">
+                                دجاج يُشوى على الحطب مع بهارات الفلفل اليماني والبخار المتصاعد.
+                            </p>
+                            <p class="card__price"><span>50</span> ر.س</p>
+                            <div class="card__actions">
+                                <a class="btn btn--outline" href="product.html?id=madhbi-chicken">عرض التفاصيل</a>
+                                <button class="btn btn--primary" type="button" data-add-to-order>أضف للطلب</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- طبق 3: فحسة يمنية -->
+                    <article class="card card--dish" data-id="fahsa-meat" data-category="traditional">
+                        <a class="card__media" href="product.html?id=fahsa-meat" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-fahsa.webp" width="480" height="360"
+                                 alt="فحسة يمنية من اللحم والمسخن في طبق فخاري" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">فحسة يمنية</h3>
+                            <p class="card__text">
+                                لحم مهروس يُطبخ على نار هادئة مع المسخن ومرق مركز بنكهة عميقة.
+                            </p>
+                            <p class="card__price"><span>45</span> ر.س</p>
+                            <div class="card__actions">
+                                <a class="btn btn--outline" href="product.html?id=fahsa-meat">عرض التفاصيل</a>
+                                <button class="btn btn--primary" type="button" data-add-to-order>أضف للطلب</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- طبق 4: سلتة يمنية -->
+                    <article class="card card--dish" data-id="saltah-meat" data-category="traditional">
+                        <a class="card__media" href="product.html?id=saltah-meat" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-saltah.webp" width="480" height="360"
+                                 alt="سلتة يمنية بلحمطري مع الأرز والصلصة" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">سلتة يمنية</h3>
+                            <p class="card__text">
+                                لحم يُطبخ ببطء مع الخضار والمقبلات، وهو الطبق المفضل للعائلات.
+                            </p>
+                            <p class="card__price"><span>40</span> ر.س</p>
+                            <div class="card__actions">
+                                <a class="btn btn--outline" href="product.html?id=saltah-meat">عرض التفاصيل</a>
+                                <button class="btn btn--primary" type="button" data-add-to-order>أضف للطلب</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="section__footer">
+                    <a class="btn btn--primary" href="menu.html">شاهد القائمة كاملة</a>
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ==================== التصنيفات ==================== -->
+        <section class="section categories" id="categories" aria-labelledby="categories-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="categories-title">اكتشف قائمة الطعام</h2>
+                    <p class="section__subtitle">اختر التصنيف الذي يناسب مزاجك وابدأ رحلتك المذهبة.</p>
+                </header>
+
+                <ul class="grid grid--categories">
+                    <li class="category-card">
+                        <a href="menu.html#main-dishes">
+                            <img src="assets/images/category-main-dishes.webp" width="420" height="320"
+                                 alt="تصنيف الأطباق الرئيسية في مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                            <span class="category-card__title">الأطباق الرئيسية</span>
+                        </a>
+                    </li>
+                    <li class="category-card">
+                        <a href="menu.html#mandi">
+                            <img src="assets/images/category-mandi.webp" width="420" height="320"
+                                 alt="تصنيف أطباق المندي اليمنية" loading="lazy" decoding="async">
+                            <span class="category-card__title">المندي</span>
+                        </a>
+                    </li>
+                    <li class="category-card">
+                        <a href="menu.html#madhbi">
+                            <img src="assets/images/category-madhbi.webp" width="420" height="320"
+                                 alt="تصنيف أطباق المظبي" loading="lazy" decoding="async">
+                            <span class="category-card__title">المظبي</span>
+                        </a>
+                    </li>
+                    <li class="category-card">
+                        <a href="menu.html#traditional">
+                            <img src="assets/images/category-traditional.webp" width="420" height="320"
+                                 alt="تصنيف الأكلات الشعبية اليمنية" loading="lazy" decoding="async">
+                            <span class="category-card__title">الأكلات الشعبية</span>
+                        </a>
+                    </li>
+                    <li class="category-card">
+                        <a href="menu.html#appetizers">
+                            <img src="assets/images/category-appetizers.webp" width="420" height="320"
+                                 alt="تصنيف المقبلات والمأكولات الخفيفة" loading="lazy" decoding="async">
+                            <span class="category-card__title">المقبلات</span>
+                        </a>
+                    </li>
+                    <li class="category-card">
+                        <a href="menu.html#drinks">
+                            <img src="assets/images/category-drinks.webp" width="420" height="320"
+                                 alt="تصنيف المشروبات الساخنة والباردة" loading="lazy" decoding="async">
+                            <span class="category-card__title">المشروبات</span>
+                        </a>
+                    </li>
+                    <li class="category-card">
+                        <a href="menu.html#desserts">
+                            <img src="assets/images/category-desserts.webp" width="420" height="320"
+                                 alt="تصنيف الحلويات اليمنية" loading="lazy" decoding="async">
+                            <span class="category-card__title">الحلويات</span>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== الأكثر طلباً ==================== -->
+        <section class="section most-ordered" id="most-ordered" aria-labelledby="most-ordered-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="most-ordered-title">الأكثر طلباً</h2>
+                    <p class="section__subtitle">أطباق اختارها عملاؤنا أكثر من غيرها هذا الموسم.</p>
+                </header>
+
+                <!-- ملاحظة: التقييمات وعدد الطلبات بيانات تجريبية، سيتم ربطها بقاعدة بيانات لاحقاً -->
+                <ul class="grid grid--cards">
+
+                    <li class="card card--dish" data-id="madi-meat" data-category="mandi">
+                        <a class="card__media" href="product.html?id=madi-meat" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-mandi-meat.webp" width="480" height="360"
+                                 alt="مندي لحم يمني" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">مندي لحم</h3>
+                            <p class="card__rating">
+                                <span aria-hidden="true">★★★★★</span>
+                                <span>4.9 من 5</span>
+                            </p>
+                            <p class="card__price"><span>85</span> ر.س</p>
+                            <p class="card__meta">عدد الطلبات: 320 طلب</p>
+                            <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                        </div>
+                    </li>
+
+                    <li class="card card--dish" data-id="madhbi-chicken" data-category="madhbi">
+                        <a class="card__media" href="product.html?id=madhbi-chicken" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-madhbi-chicken.webp" width="480" height="360"
+                                 alt="مظبي دجاج يمني" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">مظبي دجاج</h3>
+                            <p class="card__rating">
+                                <span aria-hidden="true">★★★★★</span>
+                                <span>4.8 من 5</span>
+                            </p>
+                            <p class="card__price"><span>50</span> ر.س</p>
+                            <p class="card__meta">عدد الطلبات: 265 طلب</p>
+                            <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                        </div>
+                    </li>
+
+                    <li class="card card--dish" data-id="saltah-meat" data-category="traditional">
+                        <a class="card__media" href="product.html?id=saltah-meat" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-saltah.webp" width="480" height="360"
+                                 alt="سلتة يمنية" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">سلتة يمنية</h3>
+                            <p class="card__rating">
+                                <span aria-hidden="true">★★★★☆</span>
+                                <span>4.7 من 5</span>
+                            </p>
+                            <p class="card__price"><span>40</span> ر.س</p>
+                            <p class="card__meta">عدد الطلبات: 210 طلب</p>
+                            <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                        </div>
+                    </li>
+
+                    <li class="card card--dish" data-id="shafot-chicken" data-category="traditional">
+                        <a class="card__media" href="product.html?id=shafot-chicken" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-shafot.webp" width="480" height="360"
+                                 alt="شفوت دجاج يمني" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">شفوت دجاج</h3>
+                            <p class="card__rating">
+                                <span aria-hidden="true">★★★★★</span>
+                                <span>4.9 من 5</span>
+                            </p>
+                            <p class="card__price"><span>70</span> ر.س</p>
+                            <p class="card__meta">عدد الطلبات: 180 طلب</p>
+                            <button class="btn btn--primary" type="button" data-add-to-order>أضف إلى الطلب</button>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== عروض اليوم ==================== -->
+        <section class="section offers" id="offers" aria-labelledby="offers-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="offers-title">عروض اليوم</h2>
+                    <p class="section__subtitle">عروض محدودة المدة، سريعة ولذيذة.</p>
+                </header>
+
+                <div class="offers-carousel" data-offers-carousel>
+                    <ul class="offers-track">
+
+                    <li class="card card--offer" data-id="offer-family" data-category="offers">
+                        <a class="card__media" href="product.html?id=offer-family" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/offer-family.webp" width="480" height="360"
+                                 alt="العرض العائلي مندي لحم مع الأرز والسلطة والمشروبات" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">العرض العائلي</h3>
+                            <ul class="offer__items">
+                                <li>مندي لحم</li>
+                                <li>أرز بسمتي</li>
+                                <li>سلطة عربية</li>
+                                <li>مشروبات (قهوة يمنية أو عصير)</li>
+                            </ul>
+                            <p class="card__price">
+                                <s>155 ر.س</s>
+                                <strong>125 ر.س</strong>
+                            </p>
+                            <p class="offer-countdown" data-countdown-end="2026-12-31T23:59:59">
+                                <span class="offer-countdown__label">ينتهي العرض خلال</span>
+                                <span class="offer-countdown__time" dir="ltr" data-countdown-time>--:--:--</span>
+                            </p>
+                            
+                            <button class="btn btn--primary" type="button" data-order-offer>اطلب العرض</button>
+                        </div>
+                    </li>
+
+                    <li class="card card--offer" data-id="offer-lunch" data-category="offers">
+                        <a class="card__media" href="product.html?id=offer-lunch" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/offer-lunch.webp" width="480" height="360"
+                                 alt="عرض الغداء: مظبي دجاج مع الأرز والشوربة" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">عرض الغداء</h3>
+                            <ul class="offer__items">
+                                <li>مظبي دجاج</li>
+                                <li>أرز بسمتي</li>
+                                <li>شوربة عدس يمنية</li>
+                                <li>عصير مانجو طازج</li>
+                            </ul>
+                            <p class="card__price">
+                                <s>90 ر.س</s>
+                                <strong>75 ر.س</strong>
+                            </p>
+                            <p class="offer-countdown" data-countdown-end="2026-11-30T23:59:59">
+                                <span class="offer-countdown__label">ينتهي العرض خلال</span>
+                                <span class="offer-countdown__time" dir="ltr" data-countdown-time>--:--:--</span>
+                            </p>
+                            
+                            <button class="btn btn--primary" type="button" data-order-offer>اطلب العرض</button>
+                        </div>
+                    </li>
+
+                    <li class="card card--offer" data-id="offer-group" data-category="offers">
+                        <a class="card__media" href="product.html?id=offer-group" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/offer-group.webp" width="480" height="360"
+                                 alt="عرض المندي الجماعي المناسب للتجمعات العائلية" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">عرض المندي الجماعي</h3>
+                            <ul class="offer__items">
+                                <li>مندي لحم كبير</li>
+                                <li>معصوب دجاج</li>
+                                <li>سلطة ومقبلات</li>
+                                <li>مندي ضأن</li>
+                            </ul>
+                            <p class="card__price">
+                                <s>240 ر.س</s>
+                                <strong>199 ر.س</strong>
+                            </p>
+                            <p class="offer-countdown" data-countdown-end="2027-01-15T23:59:59">
+                                <span class="offer-countdown__label">ينتهي العرض خلال</span>
+                                <span class="offer-countdown__time" dir="ltr" data-countdown-time>--:--:--</span>
+                            </p>
+                            
+                            <button class="btn btn--primary" type="button" data-order-offer>اطلب العرض</button>
+                        </div>
+                    </li>
+
+                    <li class="card card--offer" data-id="offer-saltah" data-category="offers">
+                        <a class="card__media" href="menu.html" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-fahsa.webp" width="480" height="360"
+                                 alt="عرض السلتة والفحسة اليمنية مع الخبز والشاي" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">عرض السلتة والفحسة</h3>
+                            <ul class="offer__items">
+                                <li>فحسة لحم</li>
+                                <li>سلتة يمنية</li>
+                                <li>خبز يمني طازج</li>
+                                <li>شاي عدني</li>
+                            </ul>
+                            <p class="card__price">
+                                <s>75 ر.س</s>
+                                <strong>60 ر.س</strong>
+                            </p>
+                            <p class="offer-countdown" data-countdown-end="2026-10-31T23:59:59">
+                                <span class="offer-countdown__label">ينتهي العرض خلال</span>
+                                <span class="offer-countdown__time" dir="ltr" data-countdown-time>--:--:--</span>
+                            </p>
+                            <button class="btn btn--primary" type="button" data-order-offer>اطلب العرض</button>
+                        </div>
+                    </li>
+
+                    <li class="card card--offer" data-id="offer-madhbi" data-category="offers">
+                        <a class="card__media" href="menu.html" tabindex="-1" aria-hidden="true">
+                            <img src="assets/images/dish-madhbi-chicken.webp" width="480" height="360"
+                                 alt="عرض المظبي الفردي مع الأرز والسلطة والمشروب" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">عرض المظبي الفردي</h3>
+                            <ul class="offer__items">
+                                <li>مظبي دجاج</li>
+                                <li>أرز بسمتي</li>
+                                <li>سلطة خضراء</li>
+                                <li>مشروب غازي</li>
+                            </ul>
+                            <p class="card__price">
+                                <s>65 ر.س</s>
+                                <strong>52 ر.س</strong>
+                            </p>
+                            <p class="offer-countdown" data-countdown-end="2026-11-15T23:59:59">
+                                <span class="offer-countdown__label">ينتهي العرض خلال</span>
+                                <span class="offer-countdown__time" dir="ltr" data-countdown-time>--:--:--</span>
+                            </p>
+                            <button class="btn btn--primary" type="button" data-order-offer>اطلب العرض</button>
+                        </div>
+                    </li>
+
+                    <li class="card card--offer" data-id="offer-breakfast" data-category="offers">
+                        <a class="card__media" href="menu.html" tabindex="-1" aria-hidden="true">
+<img src="assets/images/dish-shafot.webp" width="480" height="360"
+                         alt="عرض الإفطار اليمني: شفوت وفحسة وعسل ودهن" loading="lazy" decoding="async">
+                        </a>
+                        <div class="card__body">
+                            <h3 class="card__title">عرض الإفطار اليمني</h3>
+                            <ul class="offer__items">
+                                <li>شفوت يمني</li>
+                                <li>فحسة</li>
+                                <li>عسل ودهن</li>
+                                <li>شاي بالحليب</li>
+                            </ul>
+                            <p class="card__price">
+                                <s>50 ر.س</s>
+                                <strong>38 ر.س</strong>
+                            </p>
+                            <p class="offer-countdown" data-countdown-end="2027-02-28T23:59:59">
+                                <span class="offer-countdown__label">ينتهي العرض خلال</span>
+                                <span class="offer-countdown__time" dir="ltr" data-countdown-time>--:--:--</span>
+                            </p>
+                            <button class="btn btn--primary" type="button" data-order-offer>اطلب العرض</button>
+                        </div>
+                    </li>
+
+                </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== قصتنا ==================== -->
+        <section class="section story" id="story" aria-labelledby="story-title">
+            <div class="container story__inner">
+
+                <div class="story__media">
+                    <img src="assets/images/story-restaurant.svg" width="800" height="600"
+                         alt="جانب من صالة مطعم اليمن الأصيل في العلا" loading="lazy" decoding="async">
+                </div>
+
+                <div class="story__content">
+                    <h2 class="section__title" id="story-title">قصتنا</h2>
+                    <p>
+                        انطلق <strong>مطعم اليمن الأصيل</strong> من شغف عميق بالمطبخ اليمني، حين قرر
+                        رواد المطعم أن كل طبق يمني يحمل ذكرى من ذاكرة الجدة في رائحة الشواء والبهارات.
+                    </p>
+                    <p>
+                        نعمل يومياً على تحضير أطباقنا من مكونات طازجة مختارة بعناية، ونحافظ على الوصفات
+                        الأصيلة التي توارثتها الأجيال، لنقدّم لك تجربة طعام يمنية صادقة بمذاقها الحقيقي.
+                    </p>
+                    <p class="section__footer">
+                        <a class="btn btn--primary" href="about.html">تعرف علينا أكثر</a>
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== لماذا نحن ==================== -->
+        <section class="section why-us" id="why-us" aria-labelledby="why-us-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="why-us-title">لماذا نحن؟</h2>
+                    <p class="section__subtitle">أربعة أسباب تجعل تجربتك في مطعمنا مختلفة.</p>
+                </header>
+
+                <ul class="grid grid--features">
+                    <li class="feature">
+                        <img src="assets/images/feature-fresh.webp" width="320" height="240"
+                             alt="مكونات طازجة من السوق اليومي" loading="lazy" decoding="async">
+                        <h3 class="feature__title">مكونات طازجة</h3>
+                        <p class="feature__text">نشتري اللحوم والخضار يومياً من أسواق محلية موثوقة.</p>
+                    </li>
+                    <li class="feature">
+                        <img src="assets/images/feature-recipes.webp" width="320" height="240"
+                             alt="وصفات يمنية أصيلة مكتوبة بخط اليد" loading="lazy" decoding="async">
+                        <h3 class="feature__title">وصفات يمنية أصيلة</h3>
+                        <p class="feature__text">وصفات موروثة من أهل اليمن دون تغيير في المكونات.</p>
+                    </li>
+                    <li class="feature">
+                        <img src="assets/images/feature-cooking.webp" width="320" height="240"
+                             alt="شيف المطبخ يحضّر الطعام بعناية في مطبخ المطعم" loading="lazy" decoding="async">
+                        <h3 class="feature__title">طعام محضر بعناية</h3>
+                        <p class="feature__text">كل طبق يُطبخ طازجاً عند الطلب ولا يُحفظ المطبوخ.</p>
+                    </li>
+                    <li class="feature">
+                        <img src="assets/images/feature-service.svg" width="320" height="240"
+                             alt="موظفو المطعم يقدّمون خدمة مميزة للضيوف" loading="lazy" decoding="async">
+                        <h3 class="feature__title">خدمة مميزة</h3>
+                        <p class="feature__text">ضيافة يمنية أصيلة من لحظة دخولك حتى مغادرتك.</p>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== القمرية اليمنية ==================== -->
+        <section class="section qamariya-section" id="qamariya" aria-labelledby="qamariya-title">
+            <div class="qamariya-band" aria-hidden="true"></div>
+            <div class="container qamariya-section__inner">
+
+                <figure class="qamariya-figure">
+                    <img class="qamariya-img" src="assets/images/qamariya.svg" width="220" height="120"
+                         alt="القمرية اليمنية: نافذة نصف دائرية من الجص بنقوش هندسية وزجاج ملوّن"
+                         loading="lazy" decoding="async">
+                </figure>
+
+                <div class="qamariya-section__body">
+                    <p class="qamariya-section__eyebrow">من تراث صنعاء القديمة</p>
+                    <h2 class="section__title" id="qamariya-title">القمرية اليمنية</h2>
+                    <p>
+                        القمرية نافذة نصف دائرية تُشبَّك بالجص وتُكسى بزجاج ملوّن، عرفها اليمن قبل آلاف
+                        السنين وزينت واجهات بيوت صنعاء القديمة. سُمّيت بهذا الاسم لأن الضوء النافذ منها
+                        يشبه ضوء القمر. وهي هنا رمزٌ لهويتنا اليمنية الأصيلة.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== قصص الأطباق التراثية ==================== -->
+        <section class="section stories-section" id="stories" aria-labelledby="stories-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="stories-title">حكايات من مطبخنا اليمني</h2>
+                    <p class="section__subtitle">
+                        لكل طبق يمني قصة تتناقلها الأجيال. تعرّف على أصل أشهر أطباقنا.
+                    </p>
+                </header>
+
+                <ul class="grid stories-grid">
+
+                    <li class="story-card">
+                        <div class="story-card__media">
+                            <img src="assets/images/dish-mandi-meat.webp" width="480" height="360"
+                                 alt="مندي لحم يمني محضّر في التنّور الطيني" loading="lazy" decoding="async">
+                        </div>
+                        <div class="story-card__body">
+                            <span class="story-card__tag">مندي</span>
+                            <h3 class="story-card__title">المندي... فنّ الطين والنار</h3>
+                            <p class="story-card__text">
+                                وُلد المندي في حضرموت، حيث يُدفن اللحم المتبّل في تنّور ترابي
+                                وتُشعل تحته جذوع السمر، فيتشرّب الدخان العطري ويخرج اللحم طرِيّاً
+                                بنكهة لا تُنسى.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="story-card">
+                        <div class="story-card__media">
+                            <img src="assets/images/dish-saltah.webp" width="480" height="360"
+                                 alt="سلتة يمنية ساخنة تُقدَّم في إناء حجري" loading="lazy" decoding="async">
+                        </div>
+                        <div class="story-card__body">
+                            <span class="story-card__tag">سلتة</span>
+                            <h3 class="story-card__title">السلتة... طبق كل بيت يمني</h3>
+                            <p class="story-card__text">
+                                لا يكاد يخلو بيت في اليمن من السلتة؛ مرقة ساخنة تُغلى فيها
+                                الحلبة واللحم والخضار، تُقدَّم في إناء حجري يبقى يفور أمام
+                                الضيف حتى آخر لقمة.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="story-card">
+                        <div class="story-card__media">
+                            <img src="assets/images/dish-shafot.webp" width="480" height="360"
+                                 alt="شفوت يمني محضّر من الخبز واللبن" loading="lazy" decoding="async">
+                        </div>
+                        <div class="story-card__body">
+                            <span class="story-card__tag">شفوت</span>
+                            <h3 class="story-card__title">الشفوت... خبزٌ ولبنٌ وحكاية</h3>
+                            <p class="story-card__text">
+                                من موائد صنعاء القديمة وليالي رمضان؛ خبزٌ مفتّت مع لبنٍ رائب
+                                وزبيبٍ وكزبرة، طبقٌ بسيط يجمع العائلة على مائدة واحدة.
+                            </p>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== معرض الصور ==================== -->
+        <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="gallery-title">من أجواء مطعمنا</h2>
+                    <p class="section__subtitle">جولة داخل مطعم اليمن الأصيل.</p>
+                </header>
+
+                <ul class="gallery__list">
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-dishes.webp" width="600" height="450"
+                                 alt="مجموعة من الأطباق اليمنية المقدمة في مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                            <figcaption>أطباقنا المقدَّمة على الطاولة</figcaption>
+                        </figure>
+                    </li>
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-seating.svg" width="600" height="450"
+                                 alt="الجلسات الداخلية المكيّفة في مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                            <figcaption>جلسات مريحة لأفراد العائلة</figcaption>
+                        </figure>
+                    </li>
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-front.svg" width="600" height="450"
+                                 alt="واجهة مطعم اليمن الأصيل من الخارج" loading="lazy" decoding="async">
+                            <figcaption>واجهة المطعم</figcaption>
+                        </figure>
+                    </li>
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-kitchen.svg" width="600" height="450"
+                                 alt="مطبخ المطعم أثناء تحضير الأطباق" loading="lazy" decoding="async">
+                            <figcaption>مطبخنا المفتوح</figcaption>
+                        </figure>
+                    </li>
+                    <li class="gallery__item">
+                        <figure>
+                            <img src="assets/images/gallery-heritage.svg" width="600" height="450"
+                                 alt="صورة تراثية يمنية تحكي حكاية المطبخ الأصيل" loading="lazy" decoding="async">
+                            <figcaption>من ذاكرة المطبخ اليمني</figcaption>
+                        </figure>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== آراء العملاء ==================== -->
+        <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="testimonials-title">ماذا يقول عملاؤنا؟</h2>
+                    <p class="section__subtitle">آراء تجريبية من ضيوف المطعم.</p>
+                </header>
+
+                <ul class="grid grid--testimonials">
+
+                    <li class="card card--testimonial">
+                        <figure class="testimonial">
+                            <img class="testimonial__avatar" src="assets/images/customer-1.svg" width="72" height="72"
+                                 alt="صورة العميل أحمد العريقي" loading="lazy" decoding="async">
+                            <p class="testimonial__rating">
+                                <span aria-hidden="true">★★★★★</span>
+                                <span>5 من 5</span>
+                            </p>
+                            <blockquote class="testimonial__quote">
+                                <p>
+                                    أفضل مندي جربته في العلا، اللحم طري والنكهة أصيلة فعلاً.
+                                    الخدمة سريعة والمكان نظيف ورائع للعائلات.
+                                </p>
+                            </blockquote>
+                            <figcaption class="testimonial__author">
+                                <strong>أحمد العريقي</strong>
+                                <span>عميل دائم</span>
+                            </figcaption>
+                        </figure>
+                    </li>
+
+                    <li class="card card--testimonial">
+                        <figure class="testimonial">
+                            <img class="testimonial__avatar" src="assets/images/customer-2.svg" width="72" height="72"
+                                 alt="صورة العميلة سارة القحطاني" loading="lazy" decoding="async">
+                            <p class="testimonial__rating">
+                                <span aria-hidden="true">★★★★★</span>
+                                <span>5 من 5</span>
+                            </p>
+                            <blockquote class="testimonial__quote">
+                                <p>
+                                    الفحسة والسلتة كانتا ممتازتين. شعّرت أنني في بيت جدتي.
+                                    سأكرر الزيارة مع العائلة بإذن الله.
+                                </p>
+                            </blockquote>
+                            <figcaption class="testimonial__author">
+                                <strong>سارة القحطاني</strong>
+                                <span>عميلة منذ سنتين</span>
+                            </figcaption>
+                        </figure>
+                    </li>
+
+                    <li class="card card--testimonial">
+                        <figure class="testimonial">
+                            <img class="testimonial__avatar" src="assets/images/customer-3.svg" width="72" height="72"
+                                 alt="صورة العميل خالد المقطري" loading="lazy" decoding="async">
+                            <p class="testimonial__rating">
+                                <span aria-hidden="true">★★★★☆</span>
+                                <span>4 من 5</span>
+                            </p>
+                            <blockquote class="testimonial__quote">
+                                <p>
+                                    عرض المندي الجماعي ممتاز للسهرات العائلية، والأسعار في متناول الجميع.
+                                    أوصي بحجز الطاولة مسبقاً في أيام الخميس.
+                                </p>
+                            </blockquote>
+                            <figcaption class="testimonial__author">
+                                <strong>خالد المقطري</strong>
+                                <span>زائر</span>
+                            </figcaption>
+                        </figure>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== قسم الحجز ==================== -->
+        <section class="section reservation-cta" id="reservation-cta" aria-labelledby="reservation-cta-title">
+            <div class="container reservation-cta__inner">
+                <h2 class="section__title" id="reservation-cta-title">هل ترغب بتجربة مميزة؟</h2>
+                <p class="section__subtitle">
+                    احجز طاولتك الآن واستمتع بأشهى الأطباق اليمنية.
+                </p>
+                <div class="reservation-cta__actions">
+                    <a class="btn btn--primary" href="reservation.html">احجز طاولة</a>
+                    <a class="btn btn--outline" href="tel:+966501234567">اتصل بنا</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== قسم التواصل ==================== -->
+        <section class="section contact-info" id="contact-info" aria-labelledby="contact-info-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="contact-info-title">تواصل معنا</h2>
+                    <p class="section__subtitle">نسعد بخدمتك يومياً.</p>
+                </header>
+
+                <ul class="grid grid--contact">
+
+                    <li class="contact-item">
+                        <h3 class="contact-item__title">رقم الهاتف</h3>
+                        <p><a href="tel:+966501234567" dir="ltr">+966 50 123 4567</a></p>
+                    </li>
+
+                    <li class="contact-item">
+                        <h3 class="contact-item__title">واتساب</h3>
+                        <p>
+                            <a href="https://wa.me/966501234567" rel="noopener" target="_blank" dir="ltr">+966 50 123 4567</a>
+                        </p>
+                    </li>
+
+                    <li class="contact-item">
+                        <h3 class="contact-item__title">العنوان</h3>
+                        <p>
+                            <address>
+                                المملكة العربية السعودية - العلا
+                            </address>
+                        </p>
+                    </li>
+
+                    <li class="contact-item">
+                        <h3 class="contact-item__title">أوقات العمل</h3>
+                        <p>
+                            السبت - الخميس: <span dir="ltr">10:00 ص - 11:00 م</span><br>
+                            الجمعة: <span dir="ltr">2:00 م - 11:00 م</span>
+                        </p>
+                    </li>
+
+                    <li class="contact-item">
+                        <h3 class="contact-item__title">البريد الإلكتروني</h3>
+                        <p>
+                            <a href="mailto:info@almonyemen.com" dir="ltr">info@almonyemen.com</a>
+                        </p>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== الخريطة ==================== -->
+        <section class="section map-section" id="map" aria-labelledby="map-title">
+            <div class="container">
+                <h2 class="section__title" id="map-title">موقعنا على الخريطة</h2>
+
+                <!--
+                    خريطة Google Maps - عنصر مؤقت.
+                    سيتم استبدال src="about:blank" برابط موقع المطعم الحقيقي لاحقاً.
+                -->
+                <div class="map">
+                    <iframe class="map__frame"
+                            src="about:blank"
+                            title="خريطة موقع مطعم اليمن الأصيل على Google Maps"
+                            width="100%" height="450" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <p class="section__footer">
+                    <a class="btn btn--outline" href="contact.html">صفحة التواصل الكاملة</a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         التذييل - Footer
+         ============================================================ -->
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+
+            <!-- الشعار والوصف -->
+            <div class="site-footer__brand">
+                <img src="assets/images/logo.svg" width="64" height="64"
+                     alt="شعار مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                <p class="site-footer__tagline">
+                    مطبخ يمني أصيل يقدّم المندي والمظبي والفحسة والسلتة وأطباقاً شعبية بنكهة لا تُنسى.
+                </p>
+            </div>
+
+            <!-- روابط الموقع -->
+            <nav class="site-footer__nav" aria-label="روابط الموقع في التذييل">
+                <h2 class="site-footer__title">روابط الموقع</h2>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">قائمة الطعام</a></li>
+                    <li><a href="about.html">عن المطعم</a></li>
+                    <li><a href="index.html#offers">العروض</a></li>
+                    <li><a href="reservation.html">الحجوزات</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <!-- روابط التواصل الاجتماعي (استبدل الروابط بالصفحات الرسمية لاحقاً) -->
+            <div class="site-footer__social">
+                <h2 class="site-footer__title">تابعنا</h2>
+                <ul>
+                    <li><a href="#" rel="noopener" aria-label="صفحة المطعم على فيسبوك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إنستغرام">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إكس (تويتر)">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.53 3h3.04l-6.63 7.58L21.75 21h-6.1l-4.78-6.25L5.4 21H2.36l7.09-8.1L2.25 3h6.26l4.32 5.71L17.53 3Zm-1.07 16.15h1.69L7.62 4.76H5.81l10.65 14.39Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على تيك توك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.6 2h-2.9v13.2a2.5 2.5 0 1 1-2.5-2.5c.24 0 .47.04.7.11V9.7a5.6 5.6 0 1 0 4.6 5.5V8.9a6.4 6.4 0 0 0 3.8 1.24V7.2a3.6 3.6 0 0 1-3.7-3.6V2Z"/></svg>
+                    </a></li>
+                    <li><a href="https://wa.me/966501234567" rel="noopener" aria-label="تواصل عبر واتساب">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22.5l5.85-1.53a9.8 9.8 0 0 0 4.19.94h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.02-5.1-2.88-6.96A9.77 9.77 0 0 0 12.04 2Zm0 17.9h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.08.8.82-3-.19-.31a8.06 8.06 0 0 1-1.24-4.32c0-4.48 3.66-8.13 8.15-8.13a8.1 8.1 0 0 1 8.13 8.14c0 4.48-3.66 8.13-8.14 8.13Zm4.46-6.1c-.24-.13-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.77.97-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.7-.14-.24-.01-.37.11-.5.11-.11.25-.28.37-.42.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.75-1.82-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.31-.22.24-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.72 2.62 4.16 3.67.58.25 1.04.4 1.39.51.59.19 1.12.16 1.54.1.47-.07 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.46-.29Z"/></svg>
+                    </a></li>
+                </ul>
+            </div>
+
+            <!-- بيانات التواصل -->
+            <div class="site-footer__contact">
+                <h2 class="site-footer__title">معلومات التواصل</h2>
+                <ul>
+                    <li><a href="tel:+966501234567" dir="ltr">+966 50 123 4567</a></li>
+                    <li><a href="mailto:info@almonyemen.com" dir="ltr">info@almonyemen.com</a></li>
+                    <li>
+                        <address>العلا، المملكة العربية السعودية</address>
+                    </li>
+                    <li>السبت - الخميس: <span dir="ltr">10:00 ص - 11:00 م</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- حقوق النشر -->
+        <div class="site-footer__bottom">
+            <p>© 2026 مطعم اليمن الأصيل. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript للواجهة فقط - المرحلة الثالثة -->
+    <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

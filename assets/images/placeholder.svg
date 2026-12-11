@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  assets/images/placeholder.svg
+  ------------------------------------------------------------------
+  صورة بديلة محلية تُستخدم عند غياب الصورة الحقيقية.
+  • لا روابط خارجية ولا خدمات صور — ملف SVG ثابت داخل المشروع.
+  • قابل للاستبدال: ضع الصورة الحقيقية على نفس المسار في قاعدة البيانات
+    (مثل assets/images/dish-mandi-meat.webp) وستُعرض تلقائياً بلا تعديل كود.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360"
+     role="img" aria-label="صورة غير متوفرة">
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FFFDF8"/>
+            <stop offset="100%" stop-color="#F7F1E5"/>
+        </linearGradient>
+        <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F7F1E5"/>
+            <stop offset="100%" stop-color="#E7DDC9"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="480" height="360" fill="url(#bg)"/>
+
+    <!-- إطار مزخرف بألوان الموقع -->
+    <rect x="14" y="14" width="452" height="332" rx="18"
+          fill="none" stroke="#E7DDC9" stroke-width="2"/>
+    <rect x="22" y="22" width="436" height="316" rx="12"
+          fill="none" stroke="#B8860B" stroke-width="1" stroke-opacity=".35"
+          stroke-dasharray="6 8"/>
+
+    <!-- طبق دائري -->
+    <g opacity=".9">
+        <ellipse cx="240" cy="176" rx="112" ry="78" fill="url(#plate)"/>
+        <ellipse cx="240" cy="168" rx="112" ry="78" fill="#FFFFFF"/>
+        <ellipse cx="240" cy="168" rx="86" ry="58" fill="none"
+                 stroke="#E7DDC9" stroke-width="3"/>
+        <ellipse cx="240" cy="168" rx="30" ry="20" fill="#6B2F1A" opacity=".14"/>
+    </g>
+
+    <!-- شوكة وسكين على الجانبين -->
+    <g stroke="#B8860B" stroke-width="3" stroke-linecap="round" opacity=".55">
+        <path d="M104 150v56M104 150a10 10 0 0 1 0 18M104 168a10 10 0 0 1 0 18"/>
+        <path d="M376 150v56M376 150a10 10 0 0 0 0 18M376 168a10 10 0 0 0 0 18"/>
+    </g>
+
+    <!-- نص بديل -->
+    <text x="240" y="288" text-anchor="middle"
+          font-family="Cairo, Tahoma, sans-serif" font-size="19" font-weight="700"
+          fill="#6B2F1A">صورة غير متوفرة</text>
+    <text x="240" y="312" text-anchor="middle"
+          font-family="Cairo, Tahoma, sans-serif" font-size="13"
+          fill="#7A6A60">سيتم استبدالها بالصورة الرسمية لاحقاً</text>
+</svg>

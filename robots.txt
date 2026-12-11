@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# مسارات داخلية لا تُفهرس
+Disallow: /admin/
+Disallow: /app/
+Disallow: /config/
+Disallow: /database/
+Disallow: /storage/
+Disallow: /api/
+
+Sitemap: /sitemap.php

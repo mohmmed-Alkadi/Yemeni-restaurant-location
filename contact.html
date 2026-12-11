@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- الوضع الليلي: تفعيل قبل الرسم لمنع الوميض -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('aly_theme');
+                if (t !== 'dark' && t !== 'light') {
+                    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- ==================== SEO ==================== -->
+    <title>تواصل معنا | مطعم اليمن الأصيل - هاتف وواتساب وبريد إلكتروني</title>
+    <meta name="description" content="تواصل مع مطعم اليمن الأصيل في العلا: هاتف +966 50 123 4567، واتساب، بريد إلكتروني، العنوان، ساعات العمل، ونموذج تواصل للاستفسارات والطلبات.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_YE">
+    <meta property="og:site_name" content="مطعم اليمن الأصيل">
+    <meta property="og:title" content="تواصل معنا | مطعم اليمن الأصيل">
+    <meta property="og:description" content="نحن هنا للإجابة على استفساراتك واستقبال طلباتك.">
+    <meta property="og:image" content="assets/images/hero-yemeni-food.webp">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="تواصل معنا | مطعم اليمن الأصيل">
+    <meta name="twitter:description" content="هاتف وواتساب وبريد إلكتروني وعنوان وساعات عمل مطعم اليمن الأصيل في العلا.">
+    <meta name="twitter:image" content="assets/images/hero-yemeni-food.webp">
+    <meta name="theme-color" content="#A5642D">
+    <link rel="canonical" href="contact.html">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "index.html" },
+            { "@type": "ListItem", "position": 2, "name": "اتصل بنا", "item": "contact.html" }
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "تواصل معنا | مطعم اليمن الأصيل",
+        "url": "contact.html",
+        "inLanguage": "ar"
+    }
+    </script>
+
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+
+    <!-- المرحلة الثانية: CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--
+        ============================================================
+        ملاحظة للمطور (المرحلة الخامسة - PHP + MySQL):
+        نموذج التواصل يرسل بياناته إلى "#".
+        لاحقاً يتم تغيير action إلى:  action="contact.php"  method="post"
+        مع التحقق من الحقول وتخزين الرسائل في جدول messages.
+        ============================================================
+    -->
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- ============================================================
+         الترويسة الرئيسية - Header
+         ============================================================ -->
+    <header class="site-header" id="top">
+        <div class="container site-header__inner">
+
+            <div class="site-brand">
+                <a class="site-brand__link" href="index.html" aria-label="مطعم اليمن الأصيل - الصفحة الرئيسية">
+                    <img class="site-brand__logo" src="assets/images/logo.svg" width="72" height="72"
+                         alt="شعار مطعم اليمن الأصيل">
+                    <span class="site-brand__name">
+                        <strong>مطعم اليمن الأصيل</strong>
+                        <small>مطبخ يمني أصيل</small>
+                    </span>
+                </a>
+            </div>
+
+            <!-- قائمة الهاتف: تعمل بالكامل عبر CSS دون JavaScript -->
+            <input class="mobile-menu-checkbox" type="checkbox" id="mobile-menu-toggle"
+                   aria-controls="primary-navigation">
+            <label class="mobile-menu-toggle" for="mobile-menu-toggle">
+                <span>القائمة</span>
+            </label>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="التنقل الرئيسي">
+                <ul class="primary-nav__list">
+                    <li><a class="primary-nav__link" href="index.html">الرئيسية</a></li>
+                    <li><a class="primary-nav__link" href="menu.html">قائمة الطعام</a></li>
+                    <li><a class="primary-nav__link" href="about.html">عن المطعم</a></li>
+                    <li><a class="primary-nav__link" href="index.html#offers">العروض</a></li>
+                    <li><a class="primary-nav__link" href="reservation.html">الحجوزات</a></li>
+                    <li><a class="primary-nav__link is-active" href="contact.html" aria-current="page">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-header__actions">
+                <button class="cart-link" type="button" data-cart-toggle aria-expanded="false" aria-controls="cart-drawer" aria-label="سلة الطلبات">
+                    <svg class="cart-link__icon" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <path d="M2.5 3h2.2l2.5 11.4a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.25L21 7.2H6.1"/>
+                        <circle cx="9.5" cy="20" r="1.5"/>
+                        <circle cx="17.5" cy="20" r="1.5"/>
+                    </svg>
+                    <span class="cart-link__count" data-cart-count aria-live="polite">0</span>
+                </button>
+                <a class="btn btn--ghost" href="contact.html">اتصل بنا</a>
+                <a class="btn btn--primary" href="menu.html">اطلب الآن</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ==================== ترويسة الصفحة ==================== -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="مسار التنقل">
+                    <ol>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li aria-current="page">تواصل معنا</li>
+                    </ol>
+                </nav>
+
+                <h1 id="page-title">تواصل معنا</h1>
+                <p class="page-header__description">
+                    لأي استفسار أو طلب أو اقتراح، لا تتردد في مراسلتنا عبر الهاتف أو واتساب
+                    أو النموذج الموضح أدناه. نسعد بخدمتك.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== بيانات التواصل ==================== -->
+        <section class="section contact-details" id="contact-details" aria-labelledby="contact-details-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="contact-details-title">معلومات التواصل</h2>
+                    <p class="section__subtitle">كل الطرق متاحة للوصول إلينا بسرعة.</p>
+                </header>
+
+                <ul class="grid grid--contact-cards">
+
+                    <li class="contact-card">
+                        <h3 class="contact-card__title">الهاتف</h3>
+                        <p class="contact-card__text">
+                            <a href="tel:+966501234567" dir="ltr">+966 50 123 4567</a>
+                        </p>
+                        <p class="contact-card__hint">للطلبات والاستفسارات العامة</p>
+                    </li>
+
+                    <li class="contact-card">
+                        <h3 class="contact-card__title">واتساب</h3>
+                        <p class="contact-card__text">
+                            <a href="https://wa.me/966501234567" rel="noopener" target="_blank" dir="ltr">+966 50 123 4567</a>
+                        </p>
+                        <p class="contact-card__hint">أسرع طريقة لتأكيد طلبك</p>
+                    </li>
+
+                    <li class="contact-card">
+                        <h3 class="contact-card__title">البريد الإلكتروني</h3>
+                        <p class="contact-card__text">
+                            <a href="mailto:info@almonyemen.com" dir="ltr">info@almonyemen.com</a>
+                        </p>
+                        <p class="contact-card__hint">للعروض والتعاون وطلبات المناسبات</p>
+                    </li>
+
+                    <li class="contact-card">
+                        <h3 class="contact-card__title">العنوان</h3>
+                        <address class="contact-card__text">
+                            المملكة العربية السعودية - العلا
+                        </address>
+                        <p class="contact-card__hint">بجوار سوق الطبقات</p>
+                    </li>
+
+                    <li class="contact-card">
+                        <h3 class="contact-card__title">ساعات العمل</h3>
+                        <ul class="contact-card__hours">
+                            <li><span>السبت - الخميس</span> <span dir="ltr">10:00 ص - 11:00 م</span></li>
+                            <li><span>الجمعة</span> <span dir="ltr">2:00 م - 11:00 م</span></li>
+                        </ul>
+                    </li>
+
+                    <li class="contact-card">
+                        <h3 class="contact-card__title">الطلبات بالجملة</h3>
+                        <p class="contact-card__text">
+                            للطلبات التي تتجاوز 20 وجبة، تواصل معنا للحصول على أسعار خاصة.
+                        </p>
+                        <a class="btn btn--outline" href="mailto:info@almonyemen.com">راسلنا</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- ==================== نموذج التواصل + الخريطة ==================== -->
+        <section class="section contact-main" id="contact-main" aria-labelledby="contact-form-title">
+            <div class="container contact-main__inner">
+
+                <!-- النموذج -->
+                <div class="contact-form-wrap">
+                    <h2 class="section__title" id="contact-form-title">أرسل لنا رسالة</h2>
+                    <p class="section__subtitle">
+                       نموذج بسيط: املأ البيانات وأرسل الرسالة وسنرد عليك في أقرب وقت.
+                    </p>
+
+                    <form class="contact-form" method="post" action="#">
+
+                        <div class="form-field">
+                            <label for="contact-name">الاسم <span aria-hidden="true">*</span></label>
+                            <input type="text" id="contact-name" name="name"
+                                   autocomplete="name" required aria-required="true"
+                                   placeholder="مثال: سارة القحطاني">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="contact-email">البريد الإلكتروني <span aria-hidden="true">*</span></label>
+                                <input type="email" id="contact-email" name="email"
+                                       autocomplete="email" required aria-required="true"
+                                       placeholder="name@example.com">
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contact-phone">رقم الهاتف</label>
+                                <input type="tel" id="contact-phone" name="phone"
+                                       autocomplete="tel"
+                                       placeholder="مثال: 777 123 456">
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contact-subject">الموضوع <span aria-hidden="true">*</span></label>
+                            <select id="contact-subject" name="subject" required aria-required="true">
+                                <option value="">اختر الموضوع</option>
+                                <option value="reservation">حجز طاولة</option>
+                                <option value="order">طلب طعام</option>
+                                <option value="catering">خدمات ومناسبات</option>
+                                <option value="complaint">شكوى أو اقتراح</option>
+                                <option value="partnership">شراكة أو تعاون</option>
+                                <option value="other">موضوع آخر</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contact-message">الرسالة <span aria-hidden="true">*</span></label>
+                            <textarea id="contact-message" name="message" rows="6"
+                                      required aria-required="true"
+                                      maxlength="2000"
+                                      aria-describedby="hint-message"
+                                      placeholder="اكتب تفاصيل رسالتك هنا."></textarea>
+                            <p class="form-hint" id="hint-message">كلما كانت التفاصيل أوضح، كان ردنا أسرع.</p>
+                        </div>
+
+                        <div class="form-field form-field--checkbox">
+                            <input type="checkbox" id="contact-consent" name="consent">
+                            <label for="contact-consent">أوافق على استخدام بياناتي للرد على طلبي فقط.</label>
+                        </div>
+
+                        <div class="form-actions">
+                            <button class="btn btn--primary" type="submit">إرسال الرسالة</button>
+                            <button class="btn btn--ghost" type="reset">إعادة تعيين</button>
+                        </div>
+
+                    </form>
+                </div>
+
+                <!-- الخريطة -->
+                <aside class="contact-map" aria-labelledby="map-title">
+                    <h2 class="section__title" id="map-title">موقعنا على الخريطة</h2>
+                    <p class="section__subtitle">
+                        العنوان: العلا، المملكة العربية السعودية.
+                    </p>
+
+                    <!--
+                        خريطة Google Maps - عنصر مؤقت.
+                        سيتم استبدال src="about:blank" برابط موقع المطعم الحقيقي لاحقاً.
+                    -->
+                    <div class="map">
+                        <iframe class="map__frame"
+                                src="about:blank"
+                                title="خريطة موقع مطعم اليمن الأصيل على Google Maps"
+                                width="100%" height="400" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                    <p class="map__hint">
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=العلا" rel="noopener" target="_blank">
+                            افتح الموقع في خرائط جوجل
+                        </a>
+                    </p>
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- ==================== أسئلة شائعة ==================== -->
+        <section class="section faq" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+
+                <header class="section__header">
+                    <h2 class="section__title" id="faq-title">أسئلة شائعة</h2>
+                    <p class="section__subtitle">إجابات سريعة لأكثر ما يسأل عنه ضيوفنا.</p>
+                </header>
+
+                <ul class="faq__list">
+                    <li class="faq__item">
+                        <h3 class="faq__question">هل يوجد توصيل للمنازل؟</h3>
+                        <p class="faq__answer">
+                            نعم، نوصل داخل مدينة العلا خلال 30 إلى 45 دقيقة، وللمناطق البعيدة
+                            حسب الاتفاق.
+                        </p>
+                    </li>
+                    <li class="faq__item">
+                        <h3 class="faq__question">هل تقبلون حجوزات المناسبات الكبيرة؟</h3>
+                        <p class="faq__answer">
+                            نعم، نوفر غرفة خاصة للمناسبات حتى 40 ضيفاً. يرجى التواصل معنا
+                            مباشرة لتأكيد التفاصيل.
+                        </p>
+                    </li>
+                    <li class="faq__item">
+                        <h3 class="faq__question">هل توجد خيارات نباتية؟</h3>
+                        <p class="faq__answer">
+                            نوفّر أطباقاً نباتية تشمل الخضار المشوية، الفتوش، والحمص.
+                        </p>
+                    </li>
+                    <li class="faq__item">
+                        <h3 class="faq__question">هل يمكن تخصيص الطبق حسب الرغبة؟</h3>
+                        <p class="faq__answer">
+                            بالتأكيد، يمكنك إضافة ملاحظات مثل تقليل البصل أو زيادة الحرارة
+                            عند الطلب أو عبر ملاحظات الطبق.
+                        </p>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         التذييل - Footer
+         ============================================================ -->
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+
+            <div class="site-footer__brand">
+                <img src="assets/images/logo.svg" width="64" height="64"
+                     alt="شعار مطعم اليمن الأصيل" loading="lazy" decoding="async">
+                <p class="site-footer__tagline">
+                    مطبخ يمني أصيل يقدّم المندي والمظبي والفحسة والسلتة وأطباقاً شعبية بنكهة لا تُنسى.
+                </p>
+            </div>
+
+            <nav class="site-footer__nav" aria-label="روابط الموقع في التذييل">
+                <h2 class="site-footer__title">روابط الموقع</h2>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">قائمة الطعام</a></li>
+                    <li><a href="about.html">عن المطعم</a></li>
+                    <li><a href="index.html#offers">العروض</a></li>
+                    <li><a href="reservation.html">الحجوزات</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-footer__social">
+                <h2 class="site-footer__title">تابعنا</h2>
+<ul>
+                    <li><a href="#" rel="noopener" aria-label="صفحة المطعم على فيسبوك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إنستغرام">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على إكس (تويتر)">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.53 3h3.04l-6.63 7.58L21.75 21h-6.1l-4.78-6.25L5.4 21H2.36l7.09-8.1L2.25 3h6.26l4.32 5.71L17.53 3Zm-1.07 16.15h1.69L7.62 4.76H5.81l10.65 14.39Z"/></svg>
+                    </a></li>
+                    <li><a href="#" rel="noopener" aria-label="حساب المطعم على تيك توك">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.6 2h-2.9v13.2a2.5 2.5 0 1 1-2.5-2.5c.24 0 .47.04.7.11V9.7a5.6 5.6 0 1 0 4.6 5.5V8.9a6.4 6.4 0 0 0 3.8 1.24V7.2a3.6 3.6 0 0 1-3.7-3.6V2Z"/></svg>
+                    </a></li>
+                    <li><a href="https://wa.me/966501234567" rel="noopener" aria-label="تواصل عبر واتساب">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22.5l5.85-1.53a9.8 9.8 0 0 0 4.19.94h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.02-5.1-2.88-6.96A9.77 9.77 0 0 0 12.04 2Zm0 17.9h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.08.8.82-3-.19-.31a8.06 8.06 0 0 1-1.24-4.32c0-4.48 3.66-8.13 8.15-8.13a8.1 8.1 0 0 1 8.13 8.14c0 4.48-3.66 8.13-8.14 8.13Zm4.46-6.1c-.24-.13-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.77.97-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.7-.14-.24-.01-.37.11-.5.11-.11.25-.28.37-.42.12-.14.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.75-1.82-.2-.47-.4-.4-.55-.41h-.47c-.16 0-.43.06-.65.31-.22.24-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.72 2.62 4.16 3.67.58.25 1.04.4 1.39.51.59.19 1.12.16 1.54.1.47-.07 1.45-.6 1.65-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.46-.29Z"/></svg>
+                    </a></li>
+                </ul>
+            </div>
+
+            <div class="site-footer__contact">
+                <h2 class="site-footer__title">معلومات التواصل</h2>
+                <ul>
+                    <li><a href="tel:+966501234567" dir="ltr">+966 50 123 4567</a></li>
+                    <li><a href="mailto:info@almonyemen.com" dir="ltr">info@almonyemen.com</a></li>
+                    <li>
+                        <address>العلا، المملكة العربية السعودية</address>
+                    </li>
+                    <li>السبت - الخميس: <span dir="ltr">10:00 ص - 11:00 م</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="site-footer__bottom">
+            <p>© 2026 مطعم اليمن الأصيل. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript للواجهة فقط - المرحلة الثالثة -->
+    <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" width="220" height="120" role="img" aria-label="القمرية اليمنية — نافذة جصية بزجاج ملوّن">
+  <defs>
+    <radialGradient id="qglow" cx="50%" cy="100%" r="100%">
+      <stop offset="0%" stop-color="#FFF7E6" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#FFF7E6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- خلفية جصية نصف دائرية -->
+  <path d="M 6 114 A 104 104 0 0 1 214 114 Z" fill="#F4ECDA"/>
+
+  <!-- قطع الزجاج المعشّق -->
+  <path d="M 100.00 114.00 L 68.00 114.00 A 42 42 0 0 1 69.43 103.13 L 100.34 111.41 A 10 10 0 0 0 100.00 114.00 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 100.34 111.41 L 69.43 103.13 A 42 42 0 0 1 73.63 93.00 L 101.34 109.00 A 10 10 0 0 0 100.34 111.41 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 101.34 109.00 L 73.63 93.00 A 42 42 0 0 1 80.30 84.30 L 102.93 106.93 A 10 10 0 0 0 101.34 109.00 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 102.93 106.93 L 80.30 84.30 A 42 42 0 0 1 89.00 77.63 L 105.00 105.34 A 10 10 0 0 0 102.93 106.93 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 105.00 105.34 L 89.00 77.63 A 42 42 0 0 1 99.13 73.43 L 107.41 104.34 A 10 10 0 0 0 105.00 105.34 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 107.41 104.34 L 99.13 73.43 A 42 42 0 0 1 110.00 72.00 L 110.00 104.00 A 10 10 0 0 0 107.41 104.34 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 110.00 104.00 L 110.00 72.00 A 42 42 0 0 1 120.87 73.43 L 112.59 104.34 A 10 10 0 0 0 110.00 104.00 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 112.59 104.34 L 120.87 73.43 A 42 42 0 0 1 131.00 77.63 L 115.00 105.34 A 10 10 0 0 0 112.59 104.34 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 115.00 105.34 L 131.00 77.63 A 42 42 0 0 1 139.70 84.30 L 117.07 106.93 A 10 10 0 0 0 115.00 105.34 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 117.07 106.93 L 139.70 84.30 A 42 42 0 0 1 146.37 93.00 L 118.66 109.00 A 10 10 0 0 0 117.07 106.93 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 118.66 109.00 L 146.37 93.00 A 42 42 0 0 1 150.57 103.13 L 119.66 111.41 A 10 10 0 0 0 118.66 109.00 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 119.66 111.41 L 150.57 103.13 A 42 42 0 0 1 152.00 114.00 L 120.00 114.00 A 10 10 0 0 0 119.66 111.41 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 68.00 114.00 L 36.00 114.00 A 74 74 0 0 1 38.52 94.85 L 69.43 103.13 A 42 42 0 0 0 68.00 114.00 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 69.43 103.13 L 38.52 94.85 A 74 74 0 0 1 45.91 77.00 L 73.63 93.00 A 42 42 0 0 0 69.43 103.13 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 73.63 93.00 L 45.91 77.00 A 74 74 0 0 1 57.67 61.67 L 80.30 84.30 A 42 42 0 0 0 73.63 93.00 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 80.30 84.30 L 57.67 61.67 A 74 74 0 0 1 73.00 49.91 L 89.00 77.63 A 42 42 0 0 0 80.30 84.30 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 89.00 77.63 L 73.00 49.91 A 74 74 0 0 1 90.85 42.52 L 99.13 73.43 A 42 42 0 0 0 89.00 77.63 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 99.13 73.43 L 90.85 42.52 A 74 74 0 0 1 110.00 40.00 L 110.00 72.00 A 42 42 0 0 0 99.13 73.43 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 110.00 72.00 L 110.00 40.00 A 74 74 0 0 1 129.15 42.52 L 120.87 73.43 A 42 42 0 0 0 110.00 72.00 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 120.87 73.43 L 129.15 42.52 A 74 74 0 0 1 147.00 49.91 L 131.00 77.63 A 42 42 0 0 0 120.87 73.43 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 131.00 77.63 L 147.00 49.91 A 74 74 0 0 1 162.33 61.67 L 139.70 84.30 A 42 42 0 0 0 131.00 77.63 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 139.70 84.30 L 162.33 61.67 A 74 74 0 0 1 174.09 77.00 L 146.37 93.00 A 42 42 0 0 0 139.70 84.30 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 146.37 93.00 L 174.09 77.00 A 74 74 0 0 1 181.48 94.85 L 150.57 103.13 A 42 42 0 0 0 146.37 93.00 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 150.57 103.13 L 181.48 94.85 A 74 74 0 0 1 184.00 114.00 L 152.00 114.00 A 42 42 0 0 0 150.57 103.13 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 36.00 114.00 L 6.00 114.00 A 104 104 0 0 1 9.54 87.08 L 38.52 94.85 A 74 74 0 0 0 36.00 114.00 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 38.52 94.85 L 9.54 87.08 A 104 104 0 0 1 19.93 62.00 L 45.91 77.00 A 74 74 0 0 0 38.52 94.85 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 45.91 77.00 L 19.93 62.00 A 104 104 0 0 1 36.46 40.46 L 57.67 61.67 A 74 74 0 0 0 45.91 77.00 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 57.67 61.67 L 36.46 40.46 A 104 104 0 0 1 58.00 23.93 L 73.00 49.91 A 74 74 0 0 0 57.67 61.67 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 73.00 49.91 L 58.00 23.93 A 104 104 0 0 1 83.08 13.54 L 90.85 42.52 A 74 74 0 0 0 73.00 49.91 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 90.85 42.52 L 83.08 13.54 A 104 104 0 0 1 110.00 10.00 L 110.00 40.00 A 74 74 0 0 0 90.85 42.52 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 110.00 40.00 L 110.00 10.00 A 104 104 0 0 1 136.92 13.54 L 129.15 42.52 A 74 74 0 0 0 110.00 40.00 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 129.15 42.52 L 136.92 13.54 A 104 104 0 0 1 162.00 23.93 L 147.00 49.91 A 74 74 0 0 0 129.15 42.52 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 147.00 49.91 L 162.00 23.93 A 104 104 0 0 1 183.54 40.46 L 162.33 61.67 A 74 74 0 0 0 147.00 49.91 Z" fill="#2F5FA0" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 162.33 61.67 L 183.54 40.46 A 104 104 0 0 1 200.07 62.00 L 174.09 77.00 A 74 74 0 0 0 162.33 61.67 Z" fill="#D9A63C" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 174.09 77.00 L 200.07 62.00 A 104 104 0 0 1 210.46 87.08 L 181.48 94.85 A 74 74 0 0 0 174.09 77.00 Z" fill="#2E7D6B" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+  <path d="M 181.48 94.85 L 210.46 87.08 A 104 104 0 0 1 214.00 114.00 L 184.00 114.00 A 74 74 0 0 0 181.48 94.85 Z" fill="#A83A3A" fill-opacity="0.92" stroke="#CDBE9E" stroke-width="1"/>
+
+  <!-- حلقات الجص -->
+  <path d="M 100.00 114.00 A 10 10 0 0 1 120.00 114.00" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M 68.00 114.00 A 42 42 0 0 1 152.00 114.00" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M 36.00 114.00 A 74 74 0 0 1 184.00 114.00" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- فواصل شعاعية -->
+  <line x1="104.00" y1="114.00" x2="6.00" y2="114.00" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="104.20" y1="112.45" x2="9.54" y2="87.08" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="104.80" y1="111.00" x2="19.93" y2="62.00" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="105.76" y1="109.76" x2="36.46" y2="40.46" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="107.00" y1="108.80" x2="58.00" y2="23.93" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="108.45" y1="108.20" x2="83.08" y2="13.54" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="110.00" y1="108.00" x2="110.00" y2="10.00" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="111.55" y1="108.20" x2="136.92" y2="13.54" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="113.00" y1="108.80" x2="162.00" y2="23.93" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="114.24" y1="109.76" x2="183.54" y2="40.46" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="115.20" y1="111.00" x2="200.07" y2="62.00" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="115.80" y1="112.45" x2="210.46" y2="87.08" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="116.00" y1="114.00" x2="214.00" y2="114.00" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- الإطار الخارجي والقوس -->
+  <path d="M 2 114 A 108 108 0 0 1 218 114" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <line x1="2" y1="114" x2="218" y2="114" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- القمر (الهلال) في القلب -->
+  <path d="M 110 84 A 30 30 0 0 1 110 114 A 22 22 0 0 0 110 84 Z" fill="#F4ECDA"/>
+  <circle cx="110" cy="100" r="5" fill="#C9A24B"/>
+</svg>
